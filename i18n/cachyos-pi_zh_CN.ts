@@ -587,210 +587,230 @@
 <context>
     <name>AurDetailsPage</name>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="158"/>
+        <location filename="../qml/AurDetailsPage.qml" line="161"/>
         <source>Package %1 of %2</source>
         <translation>第 %1 个软件包，共 %2 个</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="165"/>
+        <location filename="../qml/AurDetailsPage.qml" line="168"/>
         <source>AUR page</source>
         <translation>AUR 页面</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="166"/>
+        <location filename="../qml/AurDetailsPage.qml" line="169"/>
         <source>Installed</source>
         <translation>已安装</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="167"/>
+        <location filename="../qml/AurDetailsPage.qml" line="170"/>
         <source>%1 · %n vote(s)</source>
         <translation>
             <numerusform>%1 · %n 票</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="168"/>
+        <location filename="../qml/AurDetailsPage.qml" line="171"/>
         <source>orphaned</source>
         <translation>无人维护</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="169"/>
+        <location filename="../qml/AurDetailsPage.qml" line="172"/>
         <source>revision %1</source>
         <translation>修订版 %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="173"/>
+        <location filename="../qml/AurDetailsPage.qml" line="176"/>
         <source>Open from the repositories</source>
         <translation>从仓库中打开</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="181"/>
+        <location filename="../qml/AurDetailsPage.qml" line="184"/>
         <source>Remove</source>
         <translation>卸载</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="189"/>
+        <location filename="../qml/AurDetailsPage.qml" line="192"/>
         <source>%1 needs this package. It is built from the AUR as well, so it is reviewed like the others.</source>
         <translation>%1 需要此软件包。它同样从 AUR 构建，因此会像其他软件包一样接受审查。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="190"/>
+        <location filename="../qml/AurDetailsPage.qml" line="193"/>
         <source>Checking which other AUR packages are needed…</source>
         <translation>正在检查还需要哪些其他 AUR 软件包…</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="192"/>
+        <location filename="../qml/AurDetailsPage.qml" line="195"/>
         <source>Other AUR packages are needed and are built first: %1. You will review each of them before anything is built.</source>
         <translation>还需要其他 AUR 软件包，它们会先被构建：%1。在开始构建之前，您将逐一审查它们。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="204"/>
+        <location filename="../qml/AurDetailsPage.qml" line="207"/>
         <source>A package with this name is available in the repositories. Install that one instead.</source>
         <translation>仓库中已有同名软件包，请改为安装那个版本。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="210"/>
+        <location filename="../qml/AurDetailsPage.qml" line="213"/>
         <source>Install “paru” to build AUR packages.</source>
         <translation>安装“paru”以构建 AUR 软件包。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="211"/>
+        <location filename="../qml/AurDetailsPage.qml" line="214"/>
         <source>This package is flagged as out of date by AUR users.</source>
         <translation>此软件包已被 AUR 用户标记为过时。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="215"/>
+        <location filename="../qml/AurDetailsPage.qml" line="218"/>
         <source>Install paru</source>
         <translation>安装 paru</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="228"/>
+        <location filename="../qml/AurDetailsPage.qml" line="231"/>
         <source>Depends on: %1</source>
         <translation>依赖：%1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="234"/>
+        <location filename="../qml/AurDetailsPage.qml" line="237"/>
         <source>Needed to build: %1</source>
         <translation>构建时需要：%1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="245"/>
+        <location filename="../qml/AurDetailsPage.qml" line="248"/>
         <source>Things to check</source>
         <translation>需要检查的地方</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="251"/>
+        <location filename="../qml/AurDetailsPage.qml" line="255"/>
+        <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the changes as well.</source>
+        <translation>自动检查标记了以下要点。它只了解常见手法，无法判断软件包是否安全，因此请同时阅读改动。</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="256"/>
         <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the script as well.</source>
         <translation>自动检查标记了以下要点。它只了解常见手法，无法判断软件包是否安全，因此请同时阅读脚本。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="252"/>
+        <location filename="../qml/AurDetailsPage.qml" line="258"/>
+        <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the changes.</source>
+        <translation>自动检查未发现异常。它只了解常见手法，无法判断软件包是否安全，因此仍请阅读改动。</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="259"/>
         <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the script.</source>
         <translation>自动检查未发现异常。它只了解常见手法，无法判断软件包是否安全，因此仍请阅读脚本。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="327"/>
+        <location filename="../qml/AurDetailsPage.qml" line="334"/>
         <source>%1, line %2</source>
         <translation>%1，第 %2 行</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="353"/>
+        <location filename="../qml/AurDetailsPage.qml" line="360"/>
         <source>Downloads its sources from: %1</source>
         <translation>从以下地址下载源：%1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="365"/>
+        <location filename="../qml/AurDetailsPage.qml" line="372"/>
         <source>Changes since version %1</source>
         <translation>自版本 %1 以来的改动</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="366"/>
+        <location filename="../qml/AurDetailsPage.qml" line="373"/>
         <source>What changed in this package since the version you have installed. Only the recipe is compared: the source code it downloads can change without showing up here.</source>
         <translation>此软件包自您安装的版本以来有哪些改动。这里只比较构建配方：它下载的源代码可能发生变化，但不会显示在这里。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="381"/>
+        <location filename="../qml/AurDetailsPage.qml" line="397"/>
+        <source>The whole script as it is now, for reference. Only the changes above are new since version %1.</source>
+        <translation>当前的完整脚本，仅供参考。自版本 %1 以来新增的内容只有上述改动。</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="398"/>
         <source>This script runs on your machine when the package is built. Read it before you continue.</source>
         <translation>此脚本会在构建软件包时在您的机器上运行。继续之前请先阅读。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="395"/>
+        <location filename="../qml/AurDetailsPage.qml" line="412"/>
         <source>The PKGBUILD could not be loaded, so this package cannot be installed from here.</source>
         <translation>无法加载 PKGBUILD，因此无法从此处安装该软件包。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="411"/>
+        <location filename="../qml/AurDetailsPage.qml" line="428"/>
         <source>This script runs as administrator when the package is installed, updated or removed.</source>
         <translation>安装、更新或卸载此软件包时，此脚本会以管理员权限运行。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="412"/>
+        <location filename="../qml/AurDetailsPage.qml" line="429"/>
         <source>This file is installed with the package and can start programs.</source>
         <translation>此文件会随软件包安装，并且可以启动程序。</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="422"/>
+        <location filename="../qml/AurDetailsPage.qml" line="446"/>
+        <source>I have read the changes and trust them</source>
+        <translation>我已阅读改动并信任它们</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="447"/>
         <source>I have read the PKGBUILD and the files above, and trust them</source>
         <translation>我已阅读 PKGBUILD 及上述文件，并信任它们</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="423"/>
+        <location filename="../qml/AurDetailsPage.qml" line="448"/>
         <source>I have read the PKGBUILD and trust it</source>
         <translation>我已阅读 PKGBUILD 并信任它</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="466"/>
+        <location filename="../qml/AurDetailsPage.qml" line="491"/>
         <source>Next package</source>
         <translation>下一个软件包</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="467"/>
+        <location filename="../qml/AurDetailsPage.qml" line="492"/>
         <source>Build and update %n package(s)</source>
         <translation>
             <numerusform>构建并更新 %n 个软件包</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="468"/>
+        <location filename="../qml/AurDetailsPage.qml" line="493"/>
         <source>Build and install %n package(s)</source>
         <translation>
             <numerusform>构建并安装 %n 个软件包</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="469"/>
+        <location filename="../qml/AurDetailsPage.qml" line="494"/>
         <source>Build and update</source>
         <translation>构建并更新</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Rebuild and reinstall</source>
         <translation>重新构建并安装</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Build and install</source>
         <translation>构建并安装</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="479"/>
+        <location filename="../qml/AurDetailsPage.qml" line="504"/>
         <source>Skip this package</source>
         <translation>跳过此软件包</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="480"/>
+        <location filename="../qml/AurDetailsPage.qml" line="505"/>
         <source>Skip</source>
         <translation>跳过</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="481"/>
+        <location filename="../qml/AurDetailsPage.qml" line="506"/>
         <source>Skip and update %n package(s)</source>
         <translation>
             <numerusform>跳过并更新 %n 个软件包</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="482"/>
+        <location filename="../qml/AurDetailsPage.qml" line="507"/>
         <source>Skip and install %n package(s)</source>
         <translation>
             <numerusform>跳过并安装 %n 个软件包</numerusform>
@@ -1937,343 +1957,343 @@ The operation failed (exit code %1).
 <context>
     <name>pkgscan</name>
     <message>
-        <location filename="../src/pkgscan.cpp" line="66"/>
+        <location filename="../src/pkgscan.cpp" line="67"/>
         <source>Downloads a script and runs it directly</source>
         <translation>下载脚本并直接运行</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="67"/>
+        <location filename="../src/pkgscan.cpp" line="68"/>
         <source>The downloaded code is executed without being stored or verified, so it can change at any time.</source>
         <translation>下载的代码未经保存或验证便被执行，因此内容可能随时改变。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="70"/>
+        <location filename="../src/pkgscan.cpp" line="71"/>
         <source>Downloads something outside the source list</source>
         <translation>下载源列表之外的资源</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="71"/>
+        <location filename="../src/pkgscan.cpp" line="72"/>
         <source>Only files listed in source=() are checked against a checksum. This download is not.</source>
         <translation>只有 source=() 中列出的文件才会进行校验和检查，此下载不在其中。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="74"/>
+        <location filename="../src/pkgscan.cpp" line="75"/>
         <source>Decodes hidden text and runs it</source>
         <translation>解码隐藏文本并运行</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="75"/>
+        <location filename="../src/pkgscan.cpp" line="76"/>
         <source>Encoding a command before running it has no purpose other than hiding what it does.</source>
         <translation>在运行命令前对其进行编码，除了隐藏其用途外没有其他目的。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="78"/>
+        <location filename="../src/pkgscan.cpp" line="79"/>
         <source>Decodes encoded data</source>
         <translation>解码已编码的数据</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="79"/>
+        <location filename="../src/pkgscan.cpp" line="80"/>
         <source>Check what the decoded data is and what happens with it.</source>
         <translation>请检查解码后的内容以及它的用途。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="82"/>
+        <location filename="../src/pkgscan.cpp" line="83"/>
         <source>Opens a network connection from the shell</source>
         <translation>从 shell 打开网络连接</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="83"/>
+        <location filename="../src/pkgscan.cpp" line="84"/>
         <source>This is how remote-control backdoors are started. A build or install script has no reason to do this.</source>
         <translation>远程控制后门通常就是这样启动的。构建或安装脚本没有理由这样做。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="87"/>
+        <location filename="../src/pkgscan.cpp" line="88"/>
         <source>Accesses keys, passwords or browser data</source>
         <translation>访问密钥、密码或浏览器数据</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="88"/>
+        <location filename="../src/pkgscan.cpp" line="89"/>
         <source>These files hold your logins. Building or installing a package never needs them.</source>
         <translation>这些文件保存着您的登录信息。构建或安装软件包从不需要它们。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="91"/>
+        <location filename="../src/pkgscan.cpp" line="92"/>
         <source>Changes who may become administrator</source>
         <translation>更改谁可以成为管理员</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="92"/>
+        <location filename="../src/pkgscan.cpp" line="93"/>
         <source>Editing sudo, polkit, PAM or the library preload list can give lasting, silent root access.</source>
         <translation>修改 sudo、polkit、PAM 或库预加载列表，可能会留下持久且隐蔽的 root 访问权限。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="95"/>
+        <location filename="../src/pkgscan.cpp" line="96"/>
         <source>Deletes a whole directory tree</source>
         <translation>删除整个目录树</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="96"/>
+        <location filename="../src/pkgscan.cpp" line="97"/>
         <source>This removes the root or home directory.</source>
         <translation>这会删除根目录或主目录。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="99"/>
+        <location filename="../src/pkgscan.cpp" line="100"/>
         <source>Contains text hidden as escape codes</source>
         <translation>包含以转义码隐藏的文本</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="100"/>
+        <location filename="../src/pkgscan.cpp" line="101"/>
         <source>Readable scripts do not need to spell out text byte by byte.</source>
         <translation>可读的脚本不需要逐字节拼写文本。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="103"/>
+        <location filename="../src/pkgscan.cpp" line="104"/>
         <source>Runs text that is put together at run time</source>
         <translation>运行在运行时拼接出来的文本</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="104"/>
+        <location filename="../src/pkgscan.cpp" line="105"/>
         <source>With eval the command that really runs is not visible in the script. Check where its input comes from.</source>
         <translation>使用 eval 时，真正执行的命令在脚本中不可见。请检查它的输入来自哪里。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="107"/>
+        <location filename="../src/pkgscan.cpp" line="108"/>
         <source>Asks for administrator rights while building</source>
         <translation>在构建时请求管理员权限</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="108"/>
+        <location filename="../src/pkgscan.cpp" line="109"/>
         <source>A build runs as your user and must not need root.</source>
         <translation>构建过程以您的用户身份运行，不应需要 root 权限。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="111"/>
+        <location filename="../src/pkgscan.cpp" line="112"/>
         <source>Touches a home directory</source>
         <translation>访问主目录</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="112"/>
+        <location filename="../src/pkgscan.cpp" line="113"/>
         <source>Packages install into system directories. Check what is read from or written to the home directory.</source>
         <translation>软件包应安装到系统目录。请检查它从主目录读取或写入了什么。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="115"/>
+        <location filename="../src/pkgscan.cpp" line="116"/>
         <source>Sets something up to run automatically</source>
         <translation>设置自动运行的内容</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="116"/>
+        <location filename="../src/pkgscan.cpp" line="117"/>
         <source>Cron jobs, autostart entries and shell start-up files keep running after the installation.</source>
         <translation>Cron 任务、自启动项和 shell 启动文件会在安装后继续运行。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="119"/>
+        <location filename="../src/pkgscan.cpp" line="120"/>
         <source>Enables or starts a service</source>
         <translation>启用或启动服务</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="120"/>
+        <location filename="../src/pkgscan.cpp" line="121"/>
         <source>Packages should leave it to you to enable their services.</source>
         <translation>软件包应把启用服务的决定留给您。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="123"/>
+        <location filename="../src/pkgscan.cpp" line="124"/>
         <source>Gives a program elevated rights</source>
         <translation>赋予程序更高权限</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="124"/>
+        <location filename="../src/pkgscan.cpp" line="125"/>
         <source>A setuid bit or capability lets the program act with more rights than the user who starts it.</source>
         <translation>setuid 位或 capability 可让程序以高于启动它的用户的权限运行。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="127"/>
+        <location filename="../src/pkgscan.cpp" line="128"/>
         <source>Turns off the check of the server&apos;s identity</source>
         <translation>关闭服务器身份验证</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="128"/>
+        <location filename="../src/pkgscan.cpp" line="129"/>
         <source>Without certificate checks anybody on the network can replace the download.</source>
         <translation>没有证书校验，网络上的任何人都可以替换下载内容。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="131"/>
+        <location filename="../src/pkgscan.cpp" line="132"/>
         <source>Changes the system while building</source>
         <translation>在构建时修改系统</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="132"/>
+        <location filename="../src/pkgscan.cpp" line="133"/>
         <source>A build only creates files inside its own directory.</source>
         <translation>构建只应在自己的目录内创建文件。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="135"/>
+        <location filename="../src/pkgscan.cpp" line="136"/>
         <source>Runs an inline script in another language</source>
         <translation>运行另一种语言的内联脚本</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="136"/>
+        <location filename="../src/pkgscan.cpp" line="137"/>
         <source>Read the embedded code as carefully as the rest.</source>
         <translation>请像对待其余部分一样仔细阅读嵌入的代码。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="233"/>
+        <location filename="../src/pkgscan.cpp" line="234"/>
         <source>Contains a long block of encoded data</source>
         <translation>包含一大段编码数据</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="234"/>
+        <location filename="../src/pkgscan.cpp" line="235"/>
         <source>Encoded blocks can hide a program or script. Check what it is decoded into.</source>
         <translation>编码块可能隐藏程序或脚本。请检查它解码后的内容。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="442"/>
+        <location filename="../src/pkgscan.cpp" line="443"/>
         <source>The PKGBUILD downloads something .SRCINFO does not list</source>
         <translation>PKGBUILD 下载了 .SRCINFO 未列出的内容</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="443"/>
+        <location filename="../src/pkgscan.cpp" line="444"/>
         <source>The AUR shows the sources from .SRCINFO, but makepkg downloads what the PKGBUILD says.</source>
         <translation>AUR 显示的是 .SRCINFO 中的源，但 makepkg 实际下载的是 PKGBUILD 指定的内容。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="594"/>
+        <location filename="../src/pkgscan.cpp" line="595"/>
         <source>Download address is put together from variables</source>
         <translation>下载地址由变量拼接而成</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="594"/>
+        <location filename="../src/pkgscan.cpp" line="595"/>
         <source>Work out where this source really comes from.</source>
         <translation>请查明此源的真实来源。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="600"/>
+        <location filename="../src/pkgscan.cpp" line="601"/>
         <source>Downloads from a bare IP address</source>
         <translation>从裸 IP 地址下载</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="601"/>
+        <location filename="../src/pkgscan.cpp" line="602"/>
         <source>Real projects publish their files under a name. %1 cannot be traced to anybody.</source>
         <translation>正规项目会以名称发布文件。%1 无法追溯到任何人。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="603"/>
+        <location filename="../src/pkgscan.cpp" line="604"/>
         <source>Downloads from a file-sharing, paste or link-shortening service</source>
         <translation>从文件分享、粘贴或短链接服务下载</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="604"/>
+        <location filename="../src/pkgscan.cpp" line="605"/>
         <source>Anybody can upload to %1 anonymously and replace the file later.</source>
         <translation>任何人都可以向 %1 匿名上传，并在之后替换文件。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="610"/>
+        <location filename="../src/pkgscan.cpp" line="611"/>
         <source>Builds whatever is in the repository at that moment</source>
         <translation>构建仓库当时的内容</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="611"/>
+        <location filename="../src/pkgscan.cpp" line="612"/>
         <source>The source is not pinned to a commit or tag, so the code can differ from what the maintainer tested.</source>
         <translation>源未固定到某个提交或标签，因此代码可能与维护者测试的内容不同。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="625"/>
+        <location filename="../src/pkgscan.cpp" line="626"/>
         <source>Download is not verified</source>
         <translation>下载内容未经校验</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="626"/>
+        <location filename="../src/pkgscan.cpp" line="627"/>
         <source>This file has no checksum and is fetched without encryption, so anybody on the network can replace it.</source>
         <translation>此文件没有校验和，且通过未加密方式获取，网络上的任何人都可以替换它。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="627"/>
+        <location filename="../src/pkgscan.cpp" line="628"/>
         <source>This file has no checksum (SKIP), so whatever the server sends is accepted.</source>
         <translation>此文件没有校验和（SKIP），因此服务器发送的任何内容都会被接受。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="629"/>
+        <location filename="../src/pkgscan.cpp" line="630"/>
         <source>Download is only verified with an outdated checksum</source>
         <translation>仅使用过时的校验和验证下载</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="630"/>
+        <location filename="../src/pkgscan.cpp" line="631"/>
         <source>MD5 and SHA-1 can be forged. Current packages use SHA-256 or BLAKE2.</source>
         <translation>MD5 和 SHA-1 可以被伪造。当前软件包使用 SHA-256 或 BLAKE2。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="800"/>
+        <location filename="../src/pkgscan.cpp" line="801"/>
         <source>Runs a command as soon as the PKGBUILD is read</source>
         <translation>读取 PKGBUILD 时立即运行命令</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="801"/>
+        <location filename="../src/pkgscan.cpp" line="802"/>
         <source>Code outside of the build functions already runs when package information is generated, before anything is built.</source>
         <translation>构建函数之外的代码会在生成软件包信息时、构建开始之前就运行。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="812"/>
+        <location filename="../src/pkgscan.cpp" line="813"/>
         <source>Writes outside the package directory</source>
         <translation>写入软件包目录之外</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="813"/>
+        <location filename="../src/pkgscan.cpp" line="814"/>
         <source>A build may only create files below $pkgdir and $srcdir. This line changes the running system directly.</source>
         <translation>构建只能在 $pkgdir 和 $srcdir 下创建文件。此行会直接修改正在运行的系统。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="842"/>
+        <location filename="../src/pkgscan.cpp" line="843"/>
         <source>Nobody maintains this package</source>
         <translation>此软件包无人维护</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="843"/>
+        <location filename="../src/pkgscan.cpp" line="844"/>
         <source>Orphaned packages can be adopted by anyone, and nobody is watching for problems.</source>
         <translation>无人维护的软件包可能被任何人接手，也没有人留意问题。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="845"/>
+        <location filename="../src/pkgscan.cpp" line="846"/>
         <source>The maintainer has changed</source>
         <translation>维护者已变更</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="846"/>
+        <location filename="../src/pkgscan.cpp" line="847"/>
         <source>Submitted by %1, now maintained by %2. Taking over an abandoned package is a known way to slip in malware.</source>
         <translation>由 %1 提交，现由 %2 维护。接管被放弃的软件包是植入恶意软件的常见手法。</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="849"/>
+        <location filename="../src/pkgscan.cpp" line="850"/>
         <source>This package is very new</source>
         <translation>此软件包非常新</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/pkgscan.cpp" line="850"/>
+        <location filename="../src/pkgscan.cpp" line="851"/>
         <source>It was first submitted %n day(s) ago, so few people have looked at it.</source>
         <translation>
             <numerusform>它首次提交于 %n 天前，因此查看过的人很少。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/pkgscan.cpp" line="854"/>
+        <location filename="../src/pkgscan.cpp" line="855"/>
         <source>The last change is %n hour(s) old. Malicious updates are usually found and removed within days.</source>
         <translation>
             <numerusform>最后一次更改发生在 %n 小时前。恶意更新通常会在几天内被发现并移除。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/pkgscan.cpp" line="859"/>
+        <location filename="../src/pkgscan.cpp" line="860"/>
         <source>It has %n vote(s). Problems in rarely used packages stay unnoticed for longer.</source>
         <translation>
             <numerusform>它有 %n 票。很少使用的软件包中的问题会更久不被发现。</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="853"/>
+        <location filename="../src/pkgscan.cpp" line="854"/>
         <source>This package changed very recently</source>
         <translation>此软件包最近刚刚更改</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="858"/>
+        <location filename="../src/pkgscan.cpp" line="859"/>
         <source>Hardly anybody uses this package</source>
         <translation>几乎无人使用此软件包</translation>
     </message>

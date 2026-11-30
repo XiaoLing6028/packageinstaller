@@ -19,19 +19,19 @@
     <message>
         <location filename="../src/appimageclient.cpp" line="345"/>
         <source>Could not copy the file to %1.</source>
-        <translation>No s'ha pogut copiar el fitxer a %1.</translation>
+        <translation>No s&apos;ha pogut copiar el fitxer a %1.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="350"/>
         <location filename="../src/appimageclient.cpp" line="364"/>
         <source>Adding the AppImage was stopped.</source>
-        <translation>S'ha aturat l'addició de l'AppImage.</translation>
+        <translation>S&apos;ha aturat l&apos;addició de l&apos;AppImage.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="353"/>
         <location filename="../src/appimageclient.cpp" line="357"/>
         <source>Could not copy the file to %1. Is there enough free space?</source>
-        <translation>No s'ha pogut copiar el fitxer a %1. Teniu prou espai lliure?</translation>
+        <translation>No s&apos;ha pogut copiar el fitxer a %1. Teniu prou espai lliure?</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="369"/>
@@ -41,38 +41,38 @@
     <message>
         <location filename="../src/appimageclient.cpp" line="377"/>
         <source>Could not create the folders for AppImages in your home directory.</source>
-        <translation>No s'han pogut crear les carpetes per a les AppImages al vostre directori personal.</translation>
+        <translation>No s&apos;han pogut crear les carpetes per a les AppImages al vostre directori personal.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="381"/>
         <location filename="../src/appimageclient.cpp" line="1220"/>
         <source>Another window of this app is adding or removing an AppImage. Try again when it has finished.</source>
-        <translation>Una altra finestra d'aquesta aplicació està afegint o eliminant una AppImage. Torneu-ho a provar quan hagi acabat.</translation>
+        <translation>Una altra finestra d&apos;aquesta aplicació està afegint o eliminant una AppImage. Torneu-ho a provar quan hagi acabat.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="402"/>
         <source>Could not create a temporary folder.</source>
-        <translation>No s'ha pogut crear una carpeta temporal.</translation>
+        <translation>No s&apos;ha pogut crear una carpeta temporal.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="404"/>
         <source>The AppImage unpacks to more than 1 GiB before its name and icon can be read, so it was not added.</source>
-        <translation>L'AppImage ocupa més d'1 GiB en desempaquetar-se abans que se'n puguin llegir el nom i la icona, així que no s'ha afegit.</translation>
+        <translation>L&apos;AppImage ocupa més d&apos;1 GiB en desempaquetar-se abans que se&apos;n puguin llegir el nom i la icona, així que no s&apos;ha afegit.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="426"/>
         <source>The AppImage could not be read. It may be damaged, or built for another kind of computer.</source>
-        <translation>No s'ha pogut llegir l'AppImage. Pot ser que estigui malmesa o que s'hagi compilat per a un altre tipus d'ordinador.</translation>
+        <translation>No s&apos;ha pogut llegir l&apos;AppImage. Pot ser que estigui malmesa o que s&apos;hagi compilat per a un altre tipus d&apos;ordinador.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="433"/>
         <source>The AppImage does not describe an application (no menu entry inside).</source>
-        <translation>L'AppImage no descriu cap aplicació (no conté cap entrada de menú).</translation>
+        <translation>L&apos;AppImage no descriu cap aplicació (no conté cap entrada de menú).</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="440"/>
         <source>Another application already uses the menu entry “%1”.</source>
-        <translation>Una altra aplicació ja utilitza l'entrada de menú «%1».</translation>
+        <translation>Una altra aplicació ja utilitza l&apos;entrada de menú «%1».</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="445"/>
@@ -82,57 +82,57 @@
     <message>
         <location filename="../src/appimageclient.cpp" line="454"/>
         <source>The list of AppImages changed in the meantime. Nothing was updated.</source>
-        <translation>La llista d'AppImages ha canviat mentrestant. No s'ha actualitzat res.</translation>
+        <translation>La llista d&apos;AppImages ha canviat mentrestant. No s&apos;ha actualitzat res.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="468"/>
         <source>Could not find a free file name in %1.</source>
-        <translation>No s'ha trobat cap nom de fitxer lliure a %1.</translation>
+        <translation>No s&apos;ha trobat cap nom de fitxer lliure a %1.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="490"/>
         <source>The menu entry inside the AppImage is not usable.</source>
-        <translation>L'entrada de menú que hi ha dins de l'AppImage no es pot fer servir.</translation>
+        <translation>L&apos;entrada de menú que hi ha dins de l&apos;AppImage no es pot fer servir.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="508"/>
         <source>Could not replace the earlier copy in %1.</source>
-        <translation>No s'ha pogut substituir la còpia anterior a %1.</translation>
+        <translation>No s&apos;ha pogut substituir la còpia anterior a %1.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="513"/>
         <source>Could not move the AppImage into %1.</source>
-        <translation>No s'ha pogut moure l'AppImage a %1.</translation>
+        <translation>No s&apos;ha pogut moure l&apos;AppImage a %1.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="519"/>
         <source>Could not write the menu entry. Nothing was changed.</source>
-        <translation>No s'ha pogut escriure l'entrada de menú. No s'ha canviat res.</translation>
+        <translation>No s&apos;ha pogut escriure l&apos;entrada de menú. No s&apos;ha canviat res.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="543"/>
         <source>%1 was added to your menu.</source>
-        <translation>%1 s'ha afegit al vostre menú.</translation>
+        <translation>%1 s&apos;ha afegit al vostre menú.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="606"/>
         <source>Shelly&apos;s own list could not be updated; it still names the apps that were moved.</source>
-        <translation>No s'ha pogut actualitzar la llista del Shelly; encara hi figuren les aplicacions que s'han mogut.</translation>
+        <translation>No s&apos;ha pogut actualitzar la llista del Shelly; encara hi figuren les aplicacions que s&apos;han mogut.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="778"/>
         <source>%1 was not moved: %2</source>
-        <translation>%1 no s'ha mogut: %2</translation>
+        <translation>%1 no s&apos;ha mogut: %2</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="786"/>
         <source>%1 changed while it was being moved, so it was left in %2.</source>
-        <translation>%1 ha canviat mentre es movia, així que s'ha deixat a %2.</translation>
+        <translation>%1 ha canviat mentre es movia, així que s&apos;ha deixat a %2.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="788"/>
         <source>%1 was copied, but could not be removed from %2.</source>
-        <translation>%1 s'ha copiat, però no s'ha pogut eliminar de %2.</translation>
+        <translation>%1 s&apos;ha copiat, però no s&apos;ha pogut eliminar de %2.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="799"/>
@@ -142,27 +142,27 @@
     <message>
         <location filename="../src/appimageclient.cpp" line="835"/>
         <source>There is no project %1 on GitHub, or it has not published a release.</source>
-        <translation>No hi ha cap projecte %1 al GitHub, o bé no n'ha publicat cap versió.</translation>
+        <translation>No hi ha cap projecte %1 al GitHub, o bé no n&apos;ha publicat cap versió.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="838"/>
         <source>GitHub answers only a limited number of questions per hour, and that limit is reached. Try again later.</source>
-        <translation>El GitHub només respon un nombre limitat de consultes per hora, i s'ha arribat a aquest límit. Torneu-ho a provar més tard.</translation>
+        <translation>El GitHub només respon un nombre limitat de consultes per hora, i s&apos;ha arribat a aquest límit. Torneu-ho a provar més tard.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="840"/>
         <source>GitHub could not be reached.</source>
-        <translation>No s'ha pogut connectar amb el GitHub.</translation>
+        <translation>No s&apos;ha pogut connectar amb el GitHub.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="848"/>
         <source>GitHub gave an answer about %1 that could not be read.</source>
-        <translation>El GitHub ha donat una resposta sobre %1 que no s'ha pogut llegir.</translation>
+        <translation>El GitHub ha donat una resposta sobre %1 que no s&apos;ha pogut llegir.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="952"/>
         <source>This is not a file on this computer.</source>
-        <translation>Això no és cap fitxer d'aquest ordinador.</translation>
+        <translation>Això no és cap fitxer d&apos;aquest ordinador.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="954"/>
@@ -190,37 +190,37 @@
     <message>
         <location filename="../src/appimageclient.cpp" line="1098"/>
         <source>Could not write to %1.</source>
-        <translation>No s'ha pogut escriure a %1.</translation>
+        <translation>No s&apos;ha pogut escriure a %1.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="1147"/>
         <source>%1 could not be downloaded. Check the connection and the free space in %2.</source>
-        <translation>No s'ha pogut baixar %1. Comproveu la connexió i l'espai lliure a %2.</translation>
+        <translation>No s&apos;ha pogut baixar %1. Comproveu la connexió i l&apos;espai lliure a %2.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="1150"/>
         <source>The file that arrived is not the one GitHub lists as %1, so it was not added.</source>
-        <translation>El fitxer que ha arribat no és el que el GitHub indica com a %1, així que no s'ha afegit.</translation>
+        <translation>El fitxer que ha arribat no és el que el GitHub indica com a %1, així que no s&apos;ha afegit.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="1214"/>
         <source>An AppImage is being added. Remove this one when that has finished.</source>
-        <translation>S'està afegint una AppImage. Elimineu aquesta quan hagi acabat.</translation>
+        <translation>S&apos;està afegint una AppImage. Elimineu aquesta quan hagi acabat.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="1227"/>
         <source>The list of AppImages changed in the meantime. Nothing was removed.</source>
-        <translation>La llista d'AppImages ha canviat mentrestant. No s'ha eliminat res.</translation>
+        <translation>La llista d&apos;AppImages ha canviat mentrestant. No s&apos;ha eliminat res.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="1233"/>
         <source>Could not delete %1.</source>
-        <translation>No s'ha pogut suprimir %1.</translation>
+        <translation>No s&apos;ha pogut suprimir %1.</translation>
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="1248"/>
         <source>Could not start the application.</source>
-        <translation>No s'ha pogut iniciar l'aplicació.</translation>
+        <translation>No s&apos;ha pogut iniciar l&apos;aplicació.</translation>
     </message>
 </context>
 <context>
@@ -228,7 +228,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="120"/>
         <source>Drop the AppImage to add it</source>
-        <translation>Deixeu anar l'AppImage per afegir-la</translation>
+        <translation>Deixeu anar l&apos;AppImage per afegir-la</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="126"/>
@@ -248,7 +248,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="137"/>
         <source>AppImage support is turned off</source>
-        <translation>El suport de l'AppImage està desactivat</translation>
+        <translation>El suport de l&apos;AppImage està desactivat</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="138"/>
@@ -311,17 +311,17 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="217"/>
         <source>Downloading %1… %2 %</source>
-        <translation>S'està baixant %1… %2 %</translation>
+        <translation>S&apos;està baixant %1… %2 %</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="218"/>
         <source>Adding %1…</source>
-        <translation>S'està afegint %1…</translation>
+        <translation>S&apos;està afegint %1…</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="219"/>
         <source>Looking for newer releases…</source>
-        <translation>S'estan buscant versions més recents…</translation>
+        <translation>S&apos;estan buscant versions més recents…</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="230"/>
@@ -377,7 +377,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="347"/>
         <source>Drop an AppImage file here, choose one with “Add AppImage…” or take one from a project on GitHub. It is copied to %1 and gets a menu entry.</source>
-        <translation>Deixeu anar un fitxer AppImage aquí, trieu-ne un amb «Afegiu una AppImage…» o agafeu-ne un d'un projecte del GitHub. Es copia a %1 i obté una entrada de menú.</translation>
+        <translation>Deixeu anar un fitxer AppImage aquí, trieu-ne un amb «Afegiu una AppImage…» o agafeu-ne un d&apos;un projecte del GitHub. Es copia a %1 i obté una entrada de menú.</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="360"/>
@@ -392,7 +392,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="367"/>
         <source>The file (%1) is copied to %2 and added to your menu. To read its name and icon the file itself is run right away, so only add files from a source you trust: nobody has checked this program and it is not sandboxed.</source>
-        <translation>El fitxer (%1) es copia a %2 i s'afegeix al vostre menú. Per llegir-ne el nom i la icona, el mateix fitxer s'executa de seguida, així que afegiu només fitxers d'una font en què confieu: ningú no ha revisat aquest programa i no està aïllat.</translation>
+        <translation>El fitxer (%1) es copia a %2 i s&apos;afegeix al vostre menú. Per llegir-ne el nom i la icona, el mateix fitxer s&apos;executa de seguida, així que afegiu només fitxers d&apos;una font en què confieu: ningú no ha revisat aquest programa i no està aïllat.</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="381"/>
@@ -419,7 +419,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="426"/>
         <source>Give the link of a project on GitHub that publishes AppImage files. The file of its newest release is downloaded, and newer releases are offered on this page as updates.</source>
-        <translation>Indiqueu l'enllaç d'un projecte del GitHub que publiqui fitxers AppImage. Es baixa el fitxer de la seva versió més recent i les versions més noves s'ofereixen en aquesta pàgina com a actualitzacions.</translation>
+        <translation>Indiqueu l&apos;enllaç d&apos;un projecte del GitHub que publiqui fitxers AppImage. Es baixa el fitxer de la seva versió més recent i les versions més noves s&apos;ofereixen en aquesta pàgina com a actualitzacions.</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="449"/>
@@ -434,7 +434,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="481"/>
         <source>Asking GitHub…</source>
-        <translation>S'està consultant el GitHub…</translation>
+        <translation>S&apos;està consultant el GitHub…</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="500"/>
@@ -444,7 +444,7 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="558"/>
         <source>The file is saved in %1 and added to your menu. To read its name and icon the file itself is run right away, so only add projects you trust: nobody has checked this program and it is not sandboxed.</source>
-        <translation>El fitxer es desa a %1 i s'afegeix al vostre menú. Per llegir-ne el nom i la icona, el mateix fitxer s'executa de seguida, així que afegiu només projectes en què confieu: ningú no ha revisat aquest programa i no està aïllat.</translation>
+        <translation>El fitxer es desa a %1 i s&apos;afegeix al vostre menú. Per llegir-ne el nom i la icona, el mateix fitxer s&apos;executa de seguida, així que afegiu només projectes en què confieu: ningú no ha revisat aquest programa i no està aïllat.</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="577"/>
@@ -459,12 +459,12 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="604"/>
         <source>You added these AppImages with %1. They can be moved to %2 and looked after by this app from now on:</source>
-        <translation>Heu afegit aquestes AppImages amb %1. Es poden moure a %2 i aquesta aplicació se'n farà càrrec a partir d'ara:</translation>
+        <translation>Heu afegit aquestes AppImages amb %1. Es poden moure a %2 i aquesta aplicació se&apos;n farà càrrec a partir d&apos;ara:</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="643"/>
         <source>Each file gets a new menu entry and its old one is removed, so it shows up only once. Apps that are updated from GitHub keep getting their updates here. Other update sources, environment variables and extra arguments are not carried over. To read its name and icon each file is run right away.</source>
-        <translation>Cada fitxer obté una entrada de menú nova i se suprimeix la que tenia, així que només apareix un cop. Les aplicacions que s'actualitzen des del GitHub seguiran rebent aquí les actualitzacions. No es conserven altres fonts d'actualització, les variables d'entorn ni els arguments addicionals. Per llegir-ne el nom i la icona, cada fitxer s'executa de seguida.</translation>
+        <translation>Cada fitxer obté una entrada de menú nova i se suprimeix la que tenia, així que només apareix un cop. Les aplicacions que s&apos;actualitzen des del GitHub seguiran rebent aquí les actualitzacions. No es conserven altres fonts d&apos;actualització, les variables d&apos;entorn ni els arguments addicionals. Per llegir-ne el nom i la icona, cada fitxer s&apos;executa de seguida.</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="655"/>
@@ -489,12 +489,12 @@
     <message>
         <location filename="../qml/AppImagePage.qml" line="698"/>
         <source>Only the menu entry is deleted. It points to %1, which is not a file this app added, so that file is left alone.</source>
-        <translation>Només se suprimeix l'entrada de menú. Apunta a %1, que no és cap fitxer que hagi afegit aquesta aplicació, així que es deixa tal com està.</translation>
+        <translation>Només se suprimeix l&apos;entrada de menú. Apunta a %1, que no és cap fitxer que hagi afegit aquesta aplicació, així que es deixa tal com està.</translation>
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="699"/>
         <source>The file %1 and its menu entry are deleted. Settings the app saved in your home directory are kept.</source>
-        <translation>Se suprimeixen el fitxer %1 i la seva entrada de menú. Es conserva la configuració que l'aplicació ha desat al vostre directori personal.</translation>
+        <translation>Se suprimeixen el fitxer %1 i la seva entrada de menú. Es conserva la configuració que l&apos;aplicació ha desat al vostre directori personal.</translation>
     </message>
 </context>
 <context>
@@ -502,22 +502,22 @@
     <message>
         <location filename="../src/aurclient.cpp" line="65"/>
         <source>The changes since the installed version could not be read from the history of this package. Read the full files below.</source>
-        <translation>No s'han pogut llegir els canvis des de la versió instal·lada a l'historial d'aquest paquet. Llegiu els fitxers complets que hi ha a sota.</translation>
+        <translation>No s&apos;han pogut llegir els canvis des de la versió instal·lada a l&apos;historial d&apos;aquest paquet. Llegiu els fitxers complets que hi ha a sota.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="329"/>
         <source>Could not reach the AUR: %1</source>
-        <translation>No s'ha pogut connectar amb l'AUR: %1</translation>
+        <translation>No s&apos;ha pogut connectar amb l&apos;AUR: %1</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="466"/>
         <source>The recipe of this package has not changed since version %1.</source>
-        <translation>La recepta d'aquest paquet no ha canviat des de la versió %1.</translation>
+        <translation>La recepta d&apos;aquest paquet no ha canviat des de la versió %1.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="528"/>
         <source>The installed version %1 is not in the history of this package, so the changes since cannot be shown. This is usual for packages that build the newest source code, whose names end in “-git”. Read the full files below.</source>
-        <translation>La versió instal·lada %1 no apareix a l'historial d'aquest paquet, així que no es poden mostrar els canvis des d'aleshores. És habitual en paquets que compilen el codi font més recent, el nom dels quals acaba en «-git». Llegiu els fitxers complets que hi ha a sota.</translation>
+        <translation>La versió instal·lada %1 no apareix a l&apos;historial d&apos;aquest paquet, així que no es poden mostrar els canvis des d&apos;aleshores. És habitual en paquets que compilen el codi font més recent, el nom dels quals acaba en «-git». Llegiu els fitxers complets que hi ha a sota.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="545"/>
@@ -527,28 +527,28 @@
     <message>
         <location filename="../src/aurclient.cpp" line="592"/>
         <source>The AUR could not be asked about dependencies, so nothing can be built right now.</source>
-        <translation>No s'ha pogut consultar l'AUR per saber les dependències, així que ara mateix no es pot compilar res.</translation>
+        <translation>No s&apos;ha pogut consultar l&apos;AUR per saber les dependències, així que ara mateix no es pot compilar res.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="640"/>
         <source>These packages need more than %1 other AUR packages, which is too many to review here.</source>
-        <translation>Aquests paquets necessiten més de %1 paquets de l'AUR addicionals, que són massa per revisar-los aquí.</translation>
+        <translation>Aquests paquets necessiten més de %1 paquets de l&apos;AUR addicionals, que són massa per revisar-los aquí.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="672"/>
         <source>%1 is not a package in the AUR.</source>
-        <translation>%1 no és cap paquet de l'AUR.</translation>
+        <translation>%1 no és cap paquet de l&apos;AUR.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="673"/>
         <location filename="../src/aurclient.cpp" line="697"/>
         <source>%1 needs %2, which is neither in the repositories nor a package in the AUR.</source>
-        <translation>%1 necessita %2, que no és ni als repositoris ni un paquet de l'AUR.</translation>
+        <translation>%1 necessita %2, que no és ni als repositoris ni un paquet de l&apos;AUR.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="690"/>
         <source>The dependencies are still being worked out.</source>
-        <translation>Encara s'estan calculant les dependències.</translation>
+        <translation>Encara s&apos;estan calculant les dependències.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="694"/>
@@ -558,7 +558,7 @@
     <message>
         <location filename="../src/aurclient.cpp" line="709"/>
         <source>%1 needs the AUR package %2, which was not reviewed and accepted.</source>
-        <translation>%1 necessita el paquet de l'AUR %2, que no heu revisat ni acceptat.</translation>
+        <translation>%1 necessita el paquet de l&apos;AUR %2, que no heu revisat ni acceptat.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="716"/>
@@ -568,12 +568,12 @@
     <message>
         <location filename="../src/aurclient.cpp" line="748"/>
         <source>“%1” could not be checked</source>
-        <translation>No s'ha pogut comprovar «%1»</translation>
+        <translation>No s&apos;ha pogut comprovar «%1»</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="749"/>
         <source>This file is part of the package and may run on your machine, but it could not be loaded for review.</source>
-        <translation>Aquest fitxer forma part del paquet i es pot executar al vostre ordinador, però no s'ha pogut carregar per revisar-lo.</translation>
+        <translation>Aquest fitxer forma part del paquet i es pot executar al vostre ordinador, però no s&apos;ha pogut carregar per revisar-lo.</translation>
     </message>
     <message>
         <location filename="../src/aurclient.cpp" line="759"/>
@@ -583,28 +583,28 @@
     <message>
         <location filename="../src/aurclient.cpp" line="760"/>
         <source>“%1” is a package in the repositories. Make sure that this is not an imitation with a misspelled name.</source>
-        <translation>«%1» és un paquet dels repositoris. Assegureu-vos que no es tracta d'una imitació amb el nom mal escrit.</translation>
+        <translation>«%1» és un paquet dels repositoris. Assegureu-vos que no es tracta d&apos;una imitació amb el nom mal escrit.</translation>
     </message>
 </context>
 <context>
     <name>AurDetailsPage</name>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="158"/>
+        <location filename="../qml/AurDetailsPage.qml" line="161"/>
         <source>Package %1 of %2</source>
         <translation>Paquet %1 de %2</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="165"/>
+        <location filename="../qml/AurDetailsPage.qml" line="168"/>
         <source>AUR page</source>
-        <translation>Pàgina de l'AUR</translation>
+        <translation>Pàgina de l&apos;AUR</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="166"/>
+        <location filename="../qml/AurDetailsPage.qml" line="169"/>
         <source>Installed</source>
         <translation>Instal·lat</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="167"/>
+        <location filename="../qml/AurDetailsPage.qml" line="170"/>
         <source>%1 · %n vote(s)</source>
         <translation>
             <numerusform>%1 · %n vot</numerusform>
@@ -612,142 +612,162 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="168"/>
+        <location filename="../qml/AurDetailsPage.qml" line="171"/>
         <source>orphaned</source>
         <translation>orfe</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="169"/>
+        <location filename="../qml/AurDetailsPage.qml" line="172"/>
         <source>revision %1</source>
         <translation>revisió %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="173"/>
+        <location filename="../qml/AurDetailsPage.qml" line="176"/>
         <source>Open from the repositories</source>
         <translation>Obriu-lo des dels repositoris</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="181"/>
+        <location filename="../qml/AurDetailsPage.qml" line="184"/>
         <source>Remove</source>
         <translation>Elimineu</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="189"/>
-        <source>%1 needs this package. It is built from the AUR as well, so it is reviewed like the others.</source>
-        <translation>%1 necessita aquest paquet. També es compila des de l'AUR, així que es revisa com els altres.</translation>
-    </message>
-    <message>
-        <location filename="../qml/AurDetailsPage.qml" line="190"/>
-        <source>Checking which other AUR packages are needed…</source>
-        <translation>S'està comprovant quins altres paquets de l'AUR calen…</translation>
-    </message>
-    <message>
         <location filename="../qml/AurDetailsPage.qml" line="192"/>
+        <source>%1 needs this package. It is built from the AUR as well, so it is reviewed like the others.</source>
+        <translation>%1 necessita aquest paquet. També es compila des de l&apos;AUR, així que es revisa com els altres.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="193"/>
+        <source>Checking which other AUR packages are needed…</source>
+        <translation>S&apos;està comprovant quins altres paquets de l&apos;AUR calen…</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="195"/>
         <source>Other AUR packages are needed and are built first: %1. You will review each of them before anything is built.</source>
-        <translation>Calen altres paquets de l'AUR i es compilen primer: %1. Revisareu cadascun abans que es compili res.</translation>
+        <translation>Calen altres paquets de l&apos;AUR i es compilen primer: %1. Revisareu cadascun abans que es compili res.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="204"/>
+        <location filename="../qml/AurDetailsPage.qml" line="207"/>
         <source>A package with this name is available in the repositories. Install that one instead.</source>
-        <translation>Hi ha un paquet amb aquest nom als repositoris. Instal·leu aquell en lloc d'aquest.</translation>
+        <translation>Hi ha un paquet amb aquest nom als repositoris. Instal·leu aquell en lloc d&apos;aquest.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="210"/>
+        <location filename="../qml/AurDetailsPage.qml" line="213"/>
         <source>Install “paru” to build AUR packages.</source>
-        <translation>Instal·leu «paru» per compilar paquets de l'AUR.</translation>
+        <translation>Instal·leu «paru» per compilar paquets de l&apos;AUR.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="211"/>
+        <location filename="../qml/AurDetailsPage.qml" line="214"/>
         <source>This package is flagged as out of date by AUR users.</source>
-        <translation>Els usuaris de l'AUR han marcat aquest paquet com a obsolet.</translation>
+        <translation>Els usuaris de l&apos;AUR han marcat aquest paquet com a obsolet.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="215"/>
+        <location filename="../qml/AurDetailsPage.qml" line="218"/>
         <source>Install paru</source>
         <translation>Instal·leu paru</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="228"/>
+        <location filename="../qml/AurDetailsPage.qml" line="231"/>
         <source>Depends on: %1</source>
         <translation>Depèn de: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="234"/>
+        <location filename="../qml/AurDetailsPage.qml" line="237"/>
         <source>Needed to build: %1</source>
         <translation>Necessari per compilar: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="245"/>
+        <location filename="../qml/AurDetailsPage.qml" line="248"/>
         <source>Things to check</source>
         <translation>Aspectes a revisar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="251"/>
+        <location filename="../qml/AurDetailsPage.qml" line="255"/>
+        <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the changes as well.</source>
+        <translation>Una comprovació automàtica ha marcat els punts següents. Només coneix les trampes habituals i no us pot assegurar que un paquet sigui segur, així que llegiu també els canvis.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="256"/>
         <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the script as well.</source>
         <translation>Una comprovació automàtica ha marcat els punts següents. Només coneix les trampes habituals i no us pot assegurar que un paquet sigui segur, així que llegiu també el script.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="252"/>
-        <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the script.</source>
-        <translation>La comprovació automàtica no ha trobat res d'estrany. Només coneix les trampes habituals i no us pot assegurar que un paquet sigui segur, així que llegiu igualment el script.</translation>
+        <location filename="../qml/AurDetailsPage.qml" line="258"/>
+        <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the changes.</source>
+        <translation>La comprovació automàtica no ha trobat res d&apos;estrany. Només coneix les trampes habituals i no us pot assegurar que un paquet sigui segur, així que llegiu igualment els canvis.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="327"/>
+        <location filename="../qml/AurDetailsPage.qml" line="259"/>
+        <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the script.</source>
+        <translation>La comprovació automàtica no ha trobat res d&apos;estrany. Només coneix les trampes habituals i no us pot assegurar que un paquet sigui segur, així que llegiu igualment el script.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="334"/>
         <source>%1, line %2</source>
         <translation>%1, línia %2</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="353"/>
+        <location filename="../qml/AurDetailsPage.qml" line="360"/>
         <source>Downloads its sources from: %1</source>
         <translation>Baixa el codi font de: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="365"/>
+        <location filename="../qml/AurDetailsPage.qml" line="372"/>
         <source>Changes since version %1</source>
         <translation>Canvis des de la versió %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="366"/>
+        <location filename="../qml/AurDetailsPage.qml" line="373"/>
         <source>What changed in this package since the version you have installed. Only the recipe is compared: the source code it downloads can change without showing up here.</source>
         <translation>Què ha canviat en aquest paquet des de la versió que teniu instal·lada. Només es compara la recepta: el codi font que baixa pot canviar sense que això es vegi aquí.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="381"/>
+        <location filename="../qml/AurDetailsPage.qml" line="397"/>
+        <source>The whole script as it is now, for reference. Only the changes above are new since version %1.</source>
+        <translation>Tot l&apos;script tal com és ara, com a referència. Només els canvis de dalt són nous des de la versió %1.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="398"/>
         <source>This script runs on your machine when the package is built. Read it before you continue.</source>
-        <translation>Aquest script s'executa al vostre ordinador quan es compila el paquet. Llegiu-lo abans de continuar.</translation>
-    </message>
-    <message>
-        <location filename="../qml/AurDetailsPage.qml" line="395"/>
-        <source>The PKGBUILD could not be loaded, so this package cannot be installed from here.</source>
-        <translation>No s'ha pogut carregar el PKGBUILD, així que aquest paquet no es pot instal·lar des d'aquí.</translation>
-    </message>
-    <message>
-        <location filename="../qml/AurDetailsPage.qml" line="411"/>
-        <source>This script runs as administrator when the package is installed, updated or removed.</source>
-        <translation>Aquest script s'executa com a administrador quan el paquet s'instal·la, s'actualitza o s'elimina.</translation>
+        <translation>Aquest script s&apos;executa al vostre ordinador quan es compila el paquet. Llegiu-lo abans de continuar.</translation>
     </message>
     <message>
         <location filename="../qml/AurDetailsPage.qml" line="412"/>
+        <source>The PKGBUILD could not be loaded, so this package cannot be installed from here.</source>
+        <translation>No s&apos;ha pogut carregar el PKGBUILD, així que aquest paquet no es pot instal·lar des d&apos;aquí.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="428"/>
+        <source>This script runs as administrator when the package is installed, updated or removed.</source>
+        <translation>Aquest script s&apos;executa com a administrador quan el paquet s&apos;instal·la, s&apos;actualitza o s&apos;elimina.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="429"/>
         <source>This file is installed with the package and can start programs.</source>
-        <translation>Aquest fitxer s'instal·la amb el paquet i pot iniciar programes.</translation>
+        <translation>Aquest fitxer s&apos;instal·la amb el paquet i pot iniciar programes.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="422"/>
+        <location filename="../qml/AurDetailsPage.qml" line="446"/>
+        <source>I have read the changes and trust them</source>
+        <translation>He llegit els canvis i me&apos;n refio</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="447"/>
         <source>I have read the PKGBUILD and the files above, and trust them</source>
-        <translation>He llegit el PKGBUILD i els fitxers de dalt, i me'n refio</translation>
+        <translation>He llegit el PKGBUILD i els fitxers de dalt, i me&apos;n refio</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="423"/>
+        <location filename="../qml/AurDetailsPage.qml" line="448"/>
         <source>I have read the PKGBUILD and trust it</source>
-        <translation>He llegit el PKGBUILD i me'n refio</translation>
+        <translation>He llegit el PKGBUILD i me&apos;n refio</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="466"/>
+        <location filename="../qml/AurDetailsPage.qml" line="491"/>
         <source>Next package</source>
         <translation>Paquet següent</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="467"/>
+        <location filename="../qml/AurDetailsPage.qml" line="492"/>
         <source>Build and update %n package(s)</source>
         <translation>
             <numerusform>Compileu i actualitzeu %n paquet</numerusform>
@@ -755,7 +775,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="468"/>
+        <location filename="../qml/AurDetailsPage.qml" line="493"/>
         <source>Build and install %n package(s)</source>
         <translation>
             <numerusform>Compileu i instal·leu %n paquet</numerusform>
@@ -763,32 +783,32 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="469"/>
+        <location filename="../qml/AurDetailsPage.qml" line="494"/>
         <source>Build and update</source>
         <translation>Compileu i actualitzeu</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Rebuild and reinstall</source>
         <translation>Recompileu i reinstal·leu</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Build and install</source>
         <translation>Compileu i instal·leu</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="479"/>
+        <location filename="../qml/AurDetailsPage.qml" line="504"/>
         <source>Skip this package</source>
         <translation>Ometeu aquest paquet</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="480"/>
+        <location filename="../qml/AurDetailsPage.qml" line="505"/>
         <source>Skip</source>
         <translation>Ometeu</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="482"/>
+        <location filename="../qml/AurDetailsPage.qml" line="507"/>
         <source>Skip and install %n package(s)</source>
         <translation>
             <numerusform>Ometeu i instal·leu %n paquet</numerusform>
@@ -796,7 +816,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="481"/>
+        <location filename="../qml/AurDetailsPage.qml" line="506"/>
         <source>Skip and update %n package(s)</source>
         <translation>
             <numerusform>Ometeu i actualitzeu %n paquet</numerusform>
@@ -809,7 +829,7 @@
     <message>
         <location filename="../qml/AurPage.qml" line="30"/>
         <source>The AUR is turned off</source>
-        <translation>L'AUR està desactivat</translation>
+        <translation>L&apos;AUR està desactivat</translation>
     </message>
     <message>
         <location filename="../qml/AurPage.qml" line="31"/>
@@ -839,12 +859,12 @@
     <message>
         <location filename="../qml/AurPage.qml" line="48"/>
         <source>Each update is built from a new PKGBUILD. Open a package to review it, or review all of them one after the other and build them together.</source>
-        <translation>Cada actualització es compila a partir d'un PKGBUILD nou. Obriu un paquet per revisar-lo, o reviseu-los tots un darrere l'altre i compileu-los junts.</translation>
+        <translation>Cada actualització es compila a partir d&apos;un PKGBUILD nou. Obriu un paquet per revisar-lo, o reviseu-los tots un darrere l&apos;altre i compileu-los junts.</translation>
     </message>
     <message>
         <location filename="../qml/AurPage.qml" line="49"/>
         <source>Each update is built from a new PKGBUILD. Open a package to review it before updating.</source>
-        <translation>Cada actualització es compila a partir d'un PKGBUILD nou. Obriu un paquet per revisar-lo abans d'actualitzar.</translation>
+        <translation>Cada actualització es compila a partir d&apos;un PKGBUILD nou. Obriu un paquet per revisar-lo abans d&apos;actualitzar.</translation>
     </message>
     <message>
         <location filename="../qml/AurPage.qml" line="71"/>
@@ -887,17 +907,17 @@
     <message>
         <location filename="../qml/AurPage.qml" line="91"/>
         <source>Looking up your AUR packages…</source>
-        <translation>S'estan consultant els vostres paquets de l'AUR…</translation>
+        <translation>S&apos;estan consultant els vostres paquets de l&apos;AUR…</translation>
     </message>
     <message>
         <location filename="../qml/AurPage.qml" line="94"/>
         <source>Type in the search field to find AUR packages.</source>
-        <translation>Escriviu al camp de cerca per trobar paquets de l'AUR.</translation>
+        <translation>Escriviu al camp de cerca per trobar paquets de l&apos;AUR.</translation>
     </message>
     <message>
         <location filename="../qml/AurPage.qml" line="95"/>
         <source>No AUR packages match “%1”.</source>
-        <translation>Cap paquet de l'AUR coincideix amb «%1».</translation>
+        <translation>Cap paquet de l&apos;AUR coincideix amb «%1».</translation>
     </message>
 </context>
 <context>
@@ -1011,7 +1031,7 @@
     <message>
         <location filename="../qml/BrowsePage.qml" line="127"/>
         <source>Nothing found in the repositories.</source>
-        <translation>No s'ha trobat res als repositoris.</translation>
+        <translation>No s&apos;ha trobat res als repositoris.</translation>
     </message>
     <message>
         <location filename="../qml/BrowsePage.qml" line="129"/>
@@ -1120,7 +1140,7 @@
     <message>
         <location filename="../qml/FlatpakDetailsPage.qml" line="66"/>
         <source>App ID</source>
-        <translation>Identificador de l'aplicació</translation>
+        <translation>Identificador de l&apos;aplicació</translation>
     </message>
     <message>
         <location filename="../qml/FlatpakDetailsPage.qml" line="70"/>
@@ -1188,7 +1208,7 @@
     <message>
         <location filename="../qml/FlatpakPage.qml" line="37"/>
         <source>No app source is set up</source>
-        <translation>No hi ha cap font d'aplicacions configurada</translation>
+        <translation>No hi ha cap font d&apos;aplicacions configurada</translation>
     </message>
     <message>
         <location filename="../qml/FlatpakPage.qml" line="38"/>
@@ -1203,7 +1223,7 @@
     <message>
         <location filename="../qml/FlatpakPage.qml" line="40"/>
         <source>Flathub is the main source of Flatpak apps. Add it to browse and install them.</source>
-        <translation>Flathub és la font principal d'aplicacions Flatpak. Afegiu-lo per explorar-les i instal·lar-les.</translation>
+        <translation>Flathub és la font principal d&apos;aplicacions Flatpak. Afegiu-lo per explorar-les i instal·lar-les.</translation>
     </message>
     <message>
         <location filename="../qml/FlatpakPage.qml" line="41"/>
@@ -1257,17 +1277,17 @@
     <message>
         <location filename="../qml/FlatpakPage.qml" line="101"/>
         <source>Loading the app catalogue…</source>
-        <translation>S'està carregant el catàleg d'aplicacions…</translation>
+        <translation>S&apos;està carregant el catàleg d&apos;aplicacions…</translation>
     </message>
     <message>
         <location filename="../qml/FlatpakPage.qml" line="102"/>
         <source>No app source is set up for all users. Add Flathub to search for apps.</source>
-        <translation>No hi ha cap font d'aplicacions configurada per a tots els usuaris. Afegiu Flathub per cercar aplicacions.</translation>
+        <translation>No hi ha cap font d&apos;aplicacions configurada per a tots els usuaris. Afegiu Flathub per cercar aplicacions.</translation>
     </message>
     <message>
         <location filename="../qml/FlatpakPage.qml" line="103"/>
         <source>The app catalogue could not be loaded.</source>
-        <translation>No s'ha pogut carregar el catàleg d'aplicacions.</translation>
+        <translation>No s&apos;ha pogut carregar el catàleg d&apos;aplicacions.</translation>
     </message>
     <message>
         <location filename="../qml/FlatpakPage.qml" line="104"/>
@@ -1298,7 +1318,7 @@
     <message>
         <location filename="../qml/HomePage.qml" line="58"/>
         <source>Optimised packages from the CachyOS and Arch repositories, plus the AUR when you want it.</source>
-        <translation>Paquets optimitzats dels repositoris del CachyOS i de l'Arch, i també l'AUR quan el vulgueu.</translation>
+        <translation>Paquets optimitzats dels repositoris del CachyOS i de l&apos;Arch, i també l&apos;AUR quan el vulgueu.</translation>
     </message>
     <message>
         <location filename="../qml/HomePage.qml" line="69"/>
@@ -1331,7 +1351,7 @@
     <message>
         <location filename="../qml/Look.qml" line="24"/>
         <source>The original teal look</source>
-        <translation>L'aspecte verd blavós original</translation>
+        <translation>L&apos;aspecte verd blavós original</translation>
     </message>
     <message>
         <location filename="../qml/Look.qml" line="43"/>
@@ -1458,7 +1478,7 @@
     <message>
         <location filename="../qml/Main.qml" line="323"/>
         <source>Search the AUR</source>
-        <translation>Cerqueu a l'AUR</translation>
+        <translation>Cerqueu a l&apos;AUR</translation>
     </message>
     <message>
         <location filename="../qml/Main.qml" line="324"/>
@@ -1501,7 +1521,7 @@
     <message>
         <location filename="../qml/SettingsPage.qml" line="39"/>
         <source>Follow the desktop</source>
-        <translation>Seguiu l'escriptori</translation>
+        <translation>Seguiu l&apos;escriptori</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="40"/>
@@ -1531,12 +1551,12 @@
     <message>
         <location filename="../qml/SettingsPage.qml" line="138"/>
         <source>Build recipes written by the community. They are not reviewed by CachyOS, are built on your machine and can run any code while doing so, so read the PKGBUILD before installing.</source>
-        <translation>Receptes de compilació escrites per la comunitat. CachyOS no les revisa, es compilen al vostre ordinador i poden executar qualsevol codi mentre ho fan, així que llegiu el PKGBUILD abans d'instal·lar.</translation>
+        <translation>Receptes de compilació escrites per la comunitat. CachyOS no les revisa, es compilen al vostre ordinador i poden executar qualsevol codi mentre ho fan, així que llegiu el PKGBUILD abans d&apos;instal·lar.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="139"/>
         <source>Building AUR packages needs “paru”, which is not installed. You can still search and review packages.</source>
-        <translation>Per compilar paquets de l'AUR cal «paru», que no està instal·lat. Tot i així podeu cercar i revisar paquets.</translation>
+        <translation>Per compilar paquets de l&apos;AUR cal «paru», que no està instal·lat. Tot i així podeu cercar i revisar paquets.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="146"/>
@@ -1546,7 +1566,7 @@
     <message>
         <location filename="../qml/SettingsPage.qml" line="147"/>
         <source>Sandboxed apps from Flathub and other Flatpak remotes. They are packaged by their developers or the Flathub community, not by CachyOS, and bring their own libraries.</source>
-        <translation>Aplicacions aïllades del Flathub i d'altres remotors Flatpak. Les empaqueten els seus desenvolupadors o la comunitat del Flathub, no CachyOS, i porten les seves pròpies biblioteques.</translation>
+        <translation>Aplicacions aïllades del Flathub i d&apos;altres remotors Flatpak. Les empaqueten els seus desenvolupadors o la comunitat del Flathub, no CachyOS, i porten les seves pròpies biblioteques.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="149"/>
@@ -1561,7 +1581,7 @@
     <message>
         <location filename="../qml/SettingsPage.qml" line="157"/>
         <source>Single-file apps that you downloaded yourself. They get a menu entry and an icon. They are not checked or sandboxed, and they are not updated for you.</source>
-        <translation>Aplicacions d'un sol fitxer que heu baixat vosaltres. Obtenen una entrada de menú i una icona. No es comproven ni estan aïllades, i no s'actualitzen per a vosaltres.</translation>
+        <translation>Aplicacions d&apos;un sol fitxer que heu baixat vosaltres. Obtenen una entrada de menú i una icona. No es comproven ni estan aïllades, i no s&apos;actualitzen per a vosaltres.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="166"/>
@@ -1576,7 +1596,7 @@
     <message>
         <location filename="../qml/SettingsPage.qml" line="171"/>
         <source>Packages are downloaded from the first mirror that answers. Ranking measures the Arch and CachyOS mirrors from your connection and rewrites the mirror lists to prefer the fast ones. Worth doing when downloads are slow or fail.</source>
-        <translation>Els paquets es baixen del primer servidor mirall que respon. La classificació mesura els servidors mirall de l'Arch i del CachyOS des de la vostra connexió i reescriu les llistes de miralls per preferir els ràpids. Val la pena fer-ho quan les baixades van lentes o fallen.</translation>
+        <translation>Els paquets es baixen del primer servidor mirall que respon. La classificació mesura els servidors mirall de l&apos;Arch i del CachyOS des de la vostra connexió i reescriu les llistes de miralls per preferir els ràpids. Val la pena fer-ho quan les baixades van lentes o fallen.</translation>
     </message>
     <message>
         <location filename="../qml/SettingsPage.qml" line="172"/>
@@ -1670,37 +1690,37 @@
     <message>
         <location filename="../src/transaction.cpp" line="90"/>
         <source>Build %1 from the AUR</source>
-        <translation>Compileu %1 des de l'AUR</translation>
+        <translation>Compileu %1 des de l&apos;AUR</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="97"/>
         <source>Flatpak will download the app and the runtime it needs, and install them for all users. It asks for permission itself if that is required.</source>
-        <translation>El Flatpak baixarà l'aplicació i l'entorn d'execució que necessita, i els instal·larà per a tots els usuaris. Si cal, demanarà permís per si mateix.</translation>
+        <translation>El Flatpak baixarà l&apos;aplicació i l&apos;entorn d&apos;execució que necessita, i els instal·larà per a tots els usuaris. Si cal, demanarà permís per si mateix.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="99"/>
         <source>The app will be removed, and with it the runtimes that no other app needs. Its data in your home directory is kept.</source>
-        <translation>S'eliminarà l'aplicació i, amb ella, els entorns d'execució que no necessita cap altra aplicació. Les seves dades al vostre directori personal es conserven.</translation>
+        <translation>S&apos;eliminarà l&apos;aplicació i, amb ella, els entorns d&apos;execució que no necessita cap altra aplicació. Les seves dades al vostre directori personal es conserven.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="100"/>
         <source>Every installed Flatpak app and runtime will be updated.</source>
-        <translation>S'actualitzaran totes les aplicacions i tots els entorns d'execució Flatpak instal·lats.</translation>
+        <translation>S&apos;actualitzaran totes les aplicacions i tots els entorns d&apos;execució Flatpak instal·lats.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="101"/>
         <source>Flathub will be added as an app source for all users.</source>
-        <translation>S'afegirà Flathub com a font d'aplicacions per a tots els usuaris.</translation>
+        <translation>S&apos;afegirà Flathub com a font d&apos;aplicacions per a tots els usuaris.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="102"/>
         <source>The package databases will be refreshed and every available update installed.</source>
-        <translation>S'actualitzaran les bases de dades dels paquets i s'instal·laran totes les actualitzacions disponibles.</translation>
+        <translation>S&apos;actualitzaran les bases de dades dels paquets i s&apos;instal·laran totes les actualitzacions disponibles.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="104"/>
         <source>The download speed of the Arch and CachyOS mirrors will be measured and the mirror lists rewritten to prefer the fast ones. This takes a minute or two; a copy of the current lists is kept until the next ranking.</source>
-        <translation>Es mesurarà la velocitat de baixada dels servidors mirall de l'Arch i del CachyOS i es reescriuran les llistes de miralls per preferir els ràpids. Trigarà un minut o dos; es conserva una còpia de les llistes actuals fins a la propera classificació.</translation>
+        <translation>Es mesurarà la velocitat de baixada dels servidors mirall de l&apos;Arch i del CachyOS i es reescriuran les llistes de miralls per preferir els ràpids. Trigarà un minut o dos; es conserva una còpia de les llistes actuals fins a la propera classificació.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="107"/>
@@ -1756,12 +1776,12 @@
     <message>
         <location filename="../src/transaction.cpp" line="243"/>
         <source>%1 is missing. Reinstall the package installer.</source>
-        <translation>Falta %1. Reinstal·leu l'instal·lador de paquets.</translation>
+        <translation>Falta %1. Reinstal·leu l&apos;instal·lador de paquets.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="296"/>
         <source>Could not start %1</source>
-        <translation>No s'ha pogut iniciar %1</translation>
+        <translation>No s&apos;ha pogut iniciar %1</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/transaction.cpp" line="339"/>
@@ -1802,13 +1822,13 @@
 The unused runtimes could not be removed (exit code %1).
 </source>
         <translation>
-No s'han pogut eliminar els entorns d'execució que no s'utilitzen (codi de sortida %1).
+No s&apos;han pogut eliminar els entorns d&apos;execució que no s&apos;utilitzen (codi de sortida %1).
 </translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="380"/>
         <source>Authentication was cancelled or denied. Nothing was changed.</source>
-        <translation>L'autenticació s'ha cancel·lat o s'ha denegat. No s'ha canviat res.</translation>
+        <translation>L&apos;autenticació s&apos;ha cancel·lat o s&apos;ha denegat. No s&apos;ha canviat res.</translation>
     </message>
     <message>
         <location filename="../src/transaction.cpp" line="382"/>
@@ -1816,7 +1836,7 @@ No s'han pogut eliminar els entorns d'execució que no s'utilitzen (codi de sort
 The operation failed (exit code %1).
 </source>
         <translation>
-L'operació ha fallat (codi de sortida %1).
+L&apos;operació ha fallat (codi de sortida %1).
 </translation>
     </message>
 </context>
@@ -1825,17 +1845,17 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../qml/TransactionDialog.qml" line="58"/>
         <source>Working out what will change…</source>
-        <translation>S'està calculant què canviarà…</translation>
+        <translation>S&apos;està calculant què canviarà…</translation>
     </message>
     <message>
         <location filename="../qml/TransactionDialog.qml" line="92"/>
         <source>Looking for an update notice…</source>
-        <translation>S'està cercant un avís d'actualització…</translation>
+        <translation>S&apos;està cercant un avís d&apos;actualització…</translation>
     </message>
     <message>
         <location filename="../qml/TransactionDialog.qml" line="110"/>
         <source>The update notices could not be checked. If CachyOS published one, it will only appear in the details of this update.</source>
-        <translation>No s'han pogut comprovar els avisos d'actualització. Si CachyOS n'ha publicat cap, només apareixerà als detalls d'aquesta actualització.</translation>
+        <translation>No s&apos;han pogut comprovar els avisos d&apos;actualització. Si CachyOS n&apos;ha publicat cap, només apareixerà als detalls d&apos;aquesta actualització.</translation>
     </message>
     <message>
         <location filename="../qml/TransactionDialog.qml" line="195"/>
@@ -1845,7 +1865,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../qml/TransactionDialog.qml" line="196"/>
         <source>The operation did not complete.</source>
-        <translation>L'operació no s'ha completat.</translation>
+        <translation>L&apos;operació no s&apos;ha completat.</translation>
     </message>
     <message>
         <location filename="../qml/TransactionDialog.qml" line="258"/>
@@ -1888,7 +1908,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../qml/UpdateNoticeBox.qml" line="24"/>
         <source>Update notice: %1</source>
-        <translation>Avís d'actualització: %1</translation>
+        <translation>Avís d&apos;actualització: %1</translation>
     </message>
 </context>
 <context>
@@ -1920,12 +1940,12 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../qml/UpdatesPage.qml" line="19"/>
         <source>Checking the repositories…</source>
-        <translation>S'estan comprovant els repositoris…</translation>
+        <translation>S&apos;estan comprovant els repositoris…</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesPage.qml" line="20"/>
         <source>Updates are always applied to the whole system.</source>
-        <translation>Les actualitzacions sempre s'apliquen a tot el sistema.</translation>
+        <translation>Les actualitzacions sempre s&apos;apliquen a tot el sistema.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesPage.qml" line="24"/>
@@ -1948,7 +1968,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/alpmdb.cpp" line="34"/>
         <source>Failed to open the pacman database: %1</source>
-        <translation>No s'ha pogut obrir la base de dades del pacman: %1</translation>
+        <translation>No s&apos;ha pogut obrir la base de dades del pacman: %1</translation>
     </message>
 </context>
 <context>
@@ -1956,12 +1976,12 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="67"/>
         <source>Downloads a script and runs it directly</source>
-        <translation>Baixa un script i l'executa directament</translation>
+        <translation>Baixa un script i l&apos;executa directament</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="68"/>
         <source>The downloaded code is executed without being stored or verified, so it can change at any time.</source>
-        <translation>El codi baixat s'executa sense desar-lo ni verificar-lo, així que pot canviar en qualsevol moment.</translation>
+        <translation>El codi baixat s&apos;executa sense desar-lo ni verificar-lo, així que pot canviar en qualsevol moment.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="71"/>
@@ -1976,12 +1996,12 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="75"/>
         <source>Decodes hidden text and runs it</source>
-        <translation>Descodifica text amagat i l'executa</translation>
+        <translation>Descodifica text amagat i l&apos;executa</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="76"/>
         <source>Encoding a command before running it has no purpose other than hiding what it does.</source>
-        <translation>Codificar una ordre abans d'executar-la no té cap altre propòsit que amagar què fa.</translation>
+        <translation>Codificar una ordre abans d&apos;executar-la no té cap altre propòsit que amagar què fa.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="79"/>
@@ -1991,17 +2011,17 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="80"/>
         <source>Check what the decoded data is and what happens with it.</source>
-        <translation>Comproveu què són les dades descodificades i què se'n fa.</translation>
+        <translation>Comproveu què són les dades descodificades i què se&apos;n fa.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="83"/>
         <source>Opens a network connection from the shell</source>
-        <translation>Obre una connexió de xarxa des de l'intèrpret d'ordres</translation>
+        <translation>Obre una connexió de xarxa des de l&apos;intèrpret d&apos;ordres</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="84"/>
         <source>This is how remote-control backdoors are started. A build or install script has no reason to do this.</source>
-        <translation>Així és com s'inicien les portes del darrere de control remot. Un script de compilació o d'instal·lació no té cap motiu per fer-ho.</translation>
+        <translation>Així és com s&apos;inicien les portes del darrere de control remot. Un script de compilació o d&apos;instal·lació no té cap motiu per fer-ho.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="88"/>
@@ -2036,7 +2056,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="100"/>
         <source>Contains text hidden as escape codes</source>
-        <translation>Conté text amagat com a codis d'escapament</translation>
+        <translation>Conté text amagat com a codis d&apos;escapament</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="101"/>
@@ -2046,22 +2066,22 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="104"/>
         <source>Runs text that is put together at run time</source>
-        <translation>Executa text que es compon en temps d'execució</translation>
+        <translation>Executa text que es compon en temps d&apos;execució</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="105"/>
         <source>With eval the command that really runs is not visible in the script. Check where its input comes from.</source>
-        <translation>Amb eval, l'ordre que realment s'executa no es veu al script. Comproveu d'on prové l'entrada.</translation>
+        <translation>Amb eval, l&apos;ordre que realment s&apos;executa no es veu al script. Comproveu d&apos;on prové l&apos;entrada.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="108"/>
         <source>Asks for administrator rights while building</source>
-        <translation>Demana drets d'administrador durant la compilació</translation>
+        <translation>Demana drets d&apos;administrador durant la compilació</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="109"/>
         <source>A build runs as your user and must not need root.</source>
-        <translation>Una compilació s'executa amb el vostre usuari i no ha de necessitar root.</translation>
+        <translation>Una compilació s&apos;executa amb el vostre usuari i no ha de necessitar root.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="112"/>
@@ -2071,17 +2091,17 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="113"/>
         <source>Packages install into system directories. Check what is read from or written to the home directory.</source>
-        <translation>Els paquets s'instal·len als directoris del sistema. Comproveu què es llegeix o s'escriu al directori personal.</translation>
+        <translation>Els paquets s&apos;instal·len als directoris del sistema. Comproveu què es llegeix o s&apos;escriu al directori personal.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="116"/>
         <source>Sets something up to run automatically</source>
-        <translation>Configura alguna cosa perquè s'executi automàticament</translation>
+        <translation>Configura alguna cosa perquè s&apos;executi automàticament</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="117"/>
         <source>Cron jobs, autostart entries and shell start-up files keep running after the installation.</source>
-        <translation>Les tasques cron, les entrades d'inici automàtic i els fitxers d'inici de l'intèrpret segueixen actius després de la instal·lació.</translation>
+        <translation>Les tasques cron, les entrades d&apos;inici automàtic i els fitxers d&apos;inici de l&apos;intèrpret segueixen actius després de la instal·lació.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="120"/>
@@ -2091,7 +2111,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="121"/>
         <source>Packages should leave it to you to enable their services.</source>
-        <translation>Els paquets haurien de deixar-vos a vosaltres l'activació dels seus serveis.</translation>
+        <translation>Els paquets haurien de deixar-vos a vosaltres l&apos;activació dels seus serveis.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="124"/>
@@ -2101,7 +2121,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="125"/>
         <source>A setuid bit or capability lets the program act with more rights than the user who starts it.</source>
-        <translation>Un bit setuid o una capability permeten que el programa actuï amb més drets que l'usuari que l'inicia.</translation>
+        <translation>Un bit setuid o una capability permeten que el programa actuï amb més drets que l&apos;usuari que l&apos;inicia.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="128"/>
@@ -2151,22 +2171,22 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="444"/>
         <source>The AUR shows the sources from .SRCINFO, but makepkg downloads what the PKGBUILD says.</source>
-        <translation>L'AUR mostra els fitxers font del .SRCINFO, però el makepkg baixa el que diu el PKGBUILD.</translation>
+        <translation>L&apos;AUR mostra els fitxers font del .SRCINFO, però el makepkg baixa el que diu el PKGBUILD.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="595"/>
         <source>Download address is put together from variables</source>
-        <translation>L'adreça de baixada es compon a partir de variables</translation>
+        <translation>L&apos;adreça de baixada es compon a partir de variables</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="595"/>
         <source>Work out where this source really comes from.</source>
-        <translation>Esbrineu d'on prové realment aquesta font.</translation>
+        <translation>Esbrineu d&apos;on prové realment aquesta font.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="601"/>
         <source>Downloads from a bare IP address</source>
-        <translation>Baixa d'una adreça IP sense nom</translation>
+        <translation>Baixa d&apos;una adreça IP sense nom</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="602"/>
@@ -2176,12 +2196,12 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="604"/>
         <source>Downloads from a file-sharing, paste or link-shortening service</source>
-        <translation>Baixa d'un servei de compartició de fitxers, d'enganxament de text o d'escurçament d'enllaços</translation>
+        <translation>Baixa d&apos;un servei de compartició de fitxers, d&apos;enganxament de text o d&apos;escurçament d&apos;enllaços</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="605"/>
         <source>Anybody can upload to %1 anonymously and replace the file later.</source>
-        <translation>Qualsevol pot penjar coses a %1 d'incògnit i substituir el fitxer després.</translation>
+        <translation>Qualsevol pot penjar coses a %1 d&apos;incògnit i substituir el fitxer després.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="611"/>
@@ -2206,7 +2226,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="628"/>
         <source>This file has no checksum (SKIP), so whatever the server sends is accepted.</source>
-        <translation>Aquest fitxer no té suma de verificació (SKIP), així que s'accepta el que enviï el servidor.</translation>
+        <translation>Aquest fitxer no té suma de verificació (SKIP), així que s&apos;accepta el que enviï el servidor.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="630"/>
@@ -2216,7 +2236,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="631"/>
         <source>MD5 and SHA-1 can be forged. Current packages use SHA-256 or BLAKE2.</source>
-        <translation>L'MD5 i el SHA-1 es poden falsificar. Els paquets actuals fan servir SHA-256 o BLAKE2.</translation>
+        <translation>L&apos;MD5 i el SHA-1 es poden falsificar. Els paquets actuals fan servir SHA-256 o BLAKE2.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="801"/>
@@ -2226,7 +2246,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="802"/>
         <source>Code outside of the build functions already runs when package information is generated, before anything is built.</source>
-        <translation>El codi que hi ha fora de les funcions de compilació ja s'executa quan es generen les dades del paquet, abans que es compili res.</translation>
+        <translation>El codi que hi ha fora de les funcions de compilació ja s&apos;executa quan es generen les dades del paquet, abans que es compili res.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="813"/>
@@ -2256,7 +2276,7 @@ L'operació ha fallat (codi de sortida %1).
     <message>
         <location filename="../src/pkgscan.cpp" line="847"/>
         <source>Submitted by %1, now maintained by %2. Taking over an abandoned package is a known way to slip in malware.</source>
-        <translation>Enviat per %1, ara el manté %2. Fer-se càrrec d'un paquet abandonat és una manera coneguda d'introduir-hi programari maliciós.</translation>
+        <translation>Enviat per %1, ara el manté %2. Fer-se càrrec d&apos;un paquet abandonat és una manera coneguda d&apos;introduir-hi programari maliciós.</translation>
     </message>
     <message>
         <location filename="../src/pkgscan.cpp" line="850"/>

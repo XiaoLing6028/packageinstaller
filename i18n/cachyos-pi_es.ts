@@ -589,22 +589,22 @@
 <context>
     <name>AurDetailsPage</name>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="158"/>
+        <location filename="../qml/AurDetailsPage.qml" line="161"/>
         <source>Package %1 of %2</source>
         <translation>Paquete %1 de %2</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="165"/>
+        <location filename="../qml/AurDetailsPage.qml" line="168"/>
         <source>AUR page</source>
         <translation>Página del AUR</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="166"/>
+        <location filename="../qml/AurDetailsPage.qml" line="169"/>
         <source>Installed</source>
         <translation>Instalado</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="167"/>
+        <location filename="../qml/AurDetailsPage.qml" line="170"/>
         <source>%1 · %n vote(s)</source>
         <translation>
             <numerusform>%1 · %n voto</numerusform>
@@ -612,142 +612,162 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="168"/>
+        <location filename="../qml/AurDetailsPage.qml" line="171"/>
         <source>orphaned</source>
         <translation>huérfano</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="169"/>
+        <location filename="../qml/AurDetailsPage.qml" line="172"/>
         <source>revision %1</source>
         <translation>revisión %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="173"/>
+        <location filename="../qml/AurDetailsPage.qml" line="176"/>
         <source>Open from the repositories</source>
         <translation>Abrir desde los repositorios</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="181"/>
+        <location filename="../qml/AurDetailsPage.qml" line="184"/>
         <source>Remove</source>
         <translation>Quitar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="189"/>
+        <location filename="../qml/AurDetailsPage.qml" line="192"/>
         <source>%1 needs this package. It is built from the AUR as well, so it is reviewed like the others.</source>
         <translation>%1 necesita este paquete. También se compila desde el AUR, así que se revisa igual que los demás.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="190"/>
+        <location filename="../qml/AurDetailsPage.qml" line="193"/>
         <source>Checking which other AUR packages are needed…</source>
         <translation>Comprobando qué otros paquetes del AUR se necesitan…</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="192"/>
+        <location filename="../qml/AurDetailsPage.qml" line="195"/>
         <source>Other AUR packages are needed and are built first: %1. You will review each of them before anything is built.</source>
         <translation>Se necesitan otros paquetes del AUR, que se compilan primero: %1. Revisarás cada uno de ellos antes de compilar nada.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="204"/>
+        <location filename="../qml/AurDetailsPage.qml" line="207"/>
         <source>A package with this name is available in the repositories. Install that one instead.</source>
         <translation>Hay un paquete con este nombre disponible en los repositorios. Instala ese en su lugar.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="210"/>
+        <location filename="../qml/AurDetailsPage.qml" line="213"/>
         <source>Install “paru” to build AUR packages.</source>
         <translation>Instala «paru» para compilar paquetes del AUR.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="211"/>
+        <location filename="../qml/AurDetailsPage.qml" line="214"/>
         <source>This package is flagged as out of date by AUR users.</source>
         <translation>Usuarios del AUR han marcado este paquete como desactualizado.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="215"/>
+        <location filename="../qml/AurDetailsPage.qml" line="218"/>
         <source>Install paru</source>
         <translation>Instalar paru</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="228"/>
+        <location filename="../qml/AurDetailsPage.qml" line="231"/>
         <source>Depends on: %1</source>
         <translation>Depende de: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="234"/>
+        <location filename="../qml/AurDetailsPage.qml" line="237"/>
         <source>Needed to build: %1</source>
         <translation>Necesario para compilar: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="245"/>
+        <location filename="../qml/AurDetailsPage.qml" line="248"/>
         <source>Things to check</source>
         <translation>Puntos que revisar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="251"/>
+        <location filename="../qml/AurDetailsPage.qml" line="255"/>
+        <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the changes as well.</source>
+        <translation>Una comprobación automática ha marcado los puntos siguientes. Solo conoce trucos habituales y no puede asegurarte que un paquete sea seguro, así que lee también los cambios.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="256"/>
         <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the script as well.</source>
         <translation>Una comprobación automática ha marcado los puntos siguientes. Solo conoce trucos habituales y no puede asegurarte que un paquete sea seguro, así que lee también el script.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="252"/>
+        <location filename="../qml/AurDetailsPage.qml" line="258"/>
+        <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the changes.</source>
+        <translation>La comprobación automática no encontró nada inusual. Solo conoce trucos habituales y no puede asegurarte que un paquete sea seguro, así que lee los cambios de todos modos.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="259"/>
         <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the script.</source>
         <translation>La comprobación automática no encontró nada inusual. Solo conoce trucos habituales y no puede asegurarte que un paquete sea seguro, así que lee el script de todos modos.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="327"/>
+        <location filename="../qml/AurDetailsPage.qml" line="334"/>
         <source>%1, line %2</source>
         <translation>%1, línea %2</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="353"/>
+        <location filename="../qml/AurDetailsPage.qml" line="360"/>
         <source>Downloads its sources from: %1</source>
         <translation>Descarga sus fuentes desde: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="365"/>
+        <location filename="../qml/AurDetailsPage.qml" line="372"/>
         <source>Changes since version %1</source>
         <translation>Cambios desde la versión %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="366"/>
+        <location filename="../qml/AurDetailsPage.qml" line="373"/>
         <source>What changed in this package since the version you have installed. Only the recipe is compared: the source code it downloads can change without showing up here.</source>
         <translation>Lo que ha cambiado en este paquete desde la versión que tienes instalada. Solo se compara la receta: el código fuente que descarga puede cambiar sin que aparezca aquí.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="381"/>
+        <location filename="../qml/AurDetailsPage.qml" line="397"/>
+        <source>The whole script as it is now, for reference. Only the changes above are new since version %1.</source>
+        <translation>El script completo tal como está ahora, como referencia. Solo los cambios anteriores son nuevos desde la versión %1.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="398"/>
         <source>This script runs on your machine when the package is built. Read it before you continue.</source>
         <translation>Este script se ejecuta en tu equipo cuando se compila el paquete. Léelo antes de continuar.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="395"/>
+        <location filename="../qml/AurDetailsPage.qml" line="412"/>
         <source>The PKGBUILD could not be loaded, so this package cannot be installed from here.</source>
         <translation>No se pudo cargar el PKGBUILD, así que este paquete no se puede instalar desde aquí.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="411"/>
+        <location filename="../qml/AurDetailsPage.qml" line="428"/>
         <source>This script runs as administrator when the package is installed, updated or removed.</source>
         <translation>Este script se ejecuta como administrador cuando el paquete se instala, se actualiza o se quita.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="412"/>
+        <location filename="../qml/AurDetailsPage.qml" line="429"/>
         <source>This file is installed with the package and can start programs.</source>
         <translation>Este archivo se instala con el paquete y puede iniciar programas.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="422"/>
+        <location filename="../qml/AurDetailsPage.qml" line="446"/>
+        <source>I have read the changes and trust them</source>
+        <translation>He leído los cambios y confío en ellos</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="447"/>
         <source>I have read the PKGBUILD and the files above, and trust them</source>
         <translation>He leído el PKGBUILD y los archivos anteriores, y confío en ellos</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="423"/>
+        <location filename="../qml/AurDetailsPage.qml" line="448"/>
         <source>I have read the PKGBUILD and trust it</source>
         <translation>He leído el PKGBUILD y confío en él</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="466"/>
+        <location filename="../qml/AurDetailsPage.qml" line="491"/>
         <source>Next package</source>
         <translation>Siguiente paquete</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="467"/>
+        <location filename="../qml/AurDetailsPage.qml" line="492"/>
         <source>Build and update %n package(s)</source>
         <translation>
             <numerusform>Compilar y actualizar %n paquete</numerusform>
@@ -755,7 +775,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="468"/>
+        <location filename="../qml/AurDetailsPage.qml" line="493"/>
         <source>Build and install %n package(s)</source>
         <translation>
             <numerusform>Compilar e instalar %n paquete</numerusform>
@@ -763,32 +783,32 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="469"/>
+        <location filename="../qml/AurDetailsPage.qml" line="494"/>
         <source>Build and update</source>
         <translation>Compilar y actualizar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Rebuild and reinstall</source>
         <translation>Recompilar y reinstalar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Build and install</source>
         <translation>Compilar e instalar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="479"/>
+        <location filename="../qml/AurDetailsPage.qml" line="504"/>
         <source>Skip this package</source>
         <translation>Omitir este paquete</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="480"/>
+        <location filename="../qml/AurDetailsPage.qml" line="505"/>
         <source>Skip</source>
         <translation>Omitir</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="481"/>
+        <location filename="../qml/AurDetailsPage.qml" line="506"/>
         <source>Skip and update %n package(s)</source>
         <translation>
             <numerusform>Omitir y actualizar %n paquete</numerusform>
@@ -796,7 +816,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="482"/>
+        <location filename="../qml/AurDetailsPage.qml" line="507"/>
         <source>Skip and install %n package(s)</source>
         <translation>
             <numerusform>Omitir e instalar %n paquete</numerusform>

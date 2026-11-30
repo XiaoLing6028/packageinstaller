@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
 <TS version="2.1" language="pt_PT">
 <context>
@@ -144,7 +144,7 @@
     </message>
     <message>
         <location filename="../src/appimageclient.cpp" line="606"/>
-        <source>Shelly's own list could not be updated; it still names the apps that were moved.</source>
+        <source>Shelly&apos;s own list could not be updated; it still names the apps that were moved.</source>
         <translation>Não foi possível atualizar a lista do Shelly; esta continua a incluir as aplicações que foram movidas.</translation>
     </message>
     <message>
@@ -468,7 +468,7 @@
     </message>
     <message>
         <location filename="../qml/AppImagePage.qml" line="655"/>
-        <source>Don't ask again</source>
+        <source>Don&apos;t ask again</source>
         <translation>Não voltar a perguntar</translation>
     </message>
     <message>
@@ -589,22 +589,22 @@
 <context>
     <name>AurDetailsPage</name>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="158"/>
+        <location filename="../qml/AurDetailsPage.qml" line="161"/>
         <source>Package %1 of %2</source>
         <translation>Pacote %1 de %2</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="165"/>
+        <location filename="../qml/AurDetailsPage.qml" line="168"/>
         <source>AUR page</source>
         <translation>Página do AUR</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="166"/>
+        <location filename="../qml/AurDetailsPage.qml" line="169"/>
         <source>Installed</source>
         <translation>Instalado</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="167"/>
+        <location filename="../qml/AurDetailsPage.qml" line="170"/>
         <source>%1 · %n vote(s)</source>
         <translation>
             <numerusform>%1 · %n voto</numerusform>
@@ -612,142 +612,162 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="168"/>
+        <location filename="../qml/AurDetailsPage.qml" line="171"/>
         <source>orphaned</source>
         <translation>órfão</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="169"/>
+        <location filename="../qml/AurDetailsPage.qml" line="172"/>
         <source>revision %1</source>
         <translation>revisão %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="173"/>
+        <location filename="../qml/AurDetailsPage.qml" line="176"/>
         <source>Open from the repositories</source>
         <translation>Abrir a versão dos repositórios</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="181"/>
+        <location filename="../qml/AurDetailsPage.qml" line="184"/>
         <source>Remove</source>
         <translation>Remover</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="189"/>
+        <location filename="../qml/AurDetailsPage.qml" line="192"/>
         <source>%1 needs this package. It is built from the AUR as well, so it is reviewed like the others.</source>
         <translation>%1 precisa deste pacote. Também é compilado a partir do AUR, pelo que é analisado como os restantes.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="190"/>
+        <location filename="../qml/AurDetailsPage.qml" line="193"/>
         <source>Checking which other AUR packages are needed…</source>
         <translation>A verificar de que outros pacotes do AUR é necessário dispor…</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="192"/>
+        <location filename="../qml/AurDetailsPage.qml" line="195"/>
         <source>Other AUR packages are needed and are built first: %1. You will review each of them before anything is built.</source>
         <translation>É necessário compilar primeiro os seguintes pacotes do AUR: %1. Terás de analisar cada um deles antes de iniciar qualquer compilação.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="204"/>
+        <location filename="../qml/AurDetailsPage.qml" line="207"/>
         <source>A package with this name is available in the repositories. Install that one instead.</source>
         <translation>Existe um pacote com este nome nos repositórios. Instala antes esse pacote.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="210"/>
+        <location filename="../qml/AurDetailsPage.qml" line="213"/>
         <source>Install “paru” to build AUR packages.</source>
         <translation>Instala o “paru” para compilar pacotes do AUR.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="211"/>
+        <location filename="../qml/AurDetailsPage.qml" line="214"/>
         <source>This package is flagged as out of date by AUR users.</source>
         <translation>Os utilizadores do AUR assinalaram este pacote como desatualizado.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="215"/>
+        <location filename="../qml/AurDetailsPage.qml" line="218"/>
         <source>Install paru</source>
         <translation>Instalar paru</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="228"/>
+        <location filename="../qml/AurDetailsPage.qml" line="231"/>
         <source>Depends on: %1</source>
         <translation>Depende de: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="234"/>
+        <location filename="../qml/AurDetailsPage.qml" line="237"/>
         <source>Needed to build: %1</source>
         <translation>Necessário para compilar: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="245"/>
+        <location filename="../qml/AurDetailsPage.qml" line="248"/>
         <source>Things to check</source>
         <translation>Aspetos a verificar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="251"/>
+        <location filename="../qml/AurDetailsPage.qml" line="255"/>
+        <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the changes as well.</source>
+        <translation>A verificação automática assinalou os aspetos abaixo. Apenas deteta padrões comuns e não permite garantir que um pacote é seguro. Lê também as alterações.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="256"/>
         <source>An automatic check marked the points below. It only knows common tricks and cannot tell you that a package is safe, so read the script as well.</source>
         <translation>A verificação automática assinalou os aspetos abaixo. Apenas deteta padrões comuns e não permite garantir que um pacote é seguro. Lê também o script.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="252"/>
+        <location filename="../qml/AurDetailsPage.qml" line="258"/>
+        <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the changes.</source>
+        <translation>A verificação automática não detetou nada de invulgar. Apenas reconhece padrões comuns e não permite garantir que um pacote é seguro. Lê, ainda assim, as alterações.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="259"/>
         <source>The automatic check found nothing unusual. It only knows common tricks and cannot tell you that a package is safe, so still read the script.</source>
         <translation>A verificação automática não detetou nada de invulgar. Apenas reconhece padrões comuns e não permite garantir que um pacote é seguro. Lê, ainda assim, o script.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="327"/>
+        <location filename="../qml/AurDetailsPage.qml" line="334"/>
         <source>%1, line %2</source>
         <translation>%1, linha %2</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="353"/>
+        <location filename="../qml/AurDetailsPage.qml" line="360"/>
         <source>Downloads its sources from: %1</source>
         <translation>Transfere o código-fonte de: %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="365"/>
+        <location filename="../qml/AurDetailsPage.qml" line="372"/>
         <source>Changes since version %1</source>
         <translation>Alterações desde a versão %1</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="366"/>
+        <location filename="../qml/AurDetailsPage.qml" line="373"/>
         <source>What changed in this package since the version you have installed. Only the recipe is compared: the source code it downloads can change without showing up here.</source>
         <translation>Alterações neste pacote desde a versão instalada. A comparação abrange apenas o PKGBUILD: o código-fonte transferido pode mudar sem que essas alterações sejam apresentadas aqui.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="381"/>
+        <location filename="../qml/AurDetailsPage.qml" line="397"/>
+        <source>The whole script as it is now, for reference. Only the changes above are new since version %1.</source>
+        <translation>O script completo tal como está agora, para referência. Apenas as alterações acima são novas desde a versão %1.</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="398"/>
         <source>This script runs on your machine when the package is built. Read it before you continue.</source>
         <translation>Este script é executado no teu computador durante a compilação do pacote. Lê-o antes de continuar.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="395"/>
+        <location filename="../qml/AurDetailsPage.qml" line="412"/>
         <source>The PKGBUILD could not be loaded, so this package cannot be installed from here.</source>
         <translation>Não foi possível carregar o PKGBUILD, pelo que não é possível instalar este pacote a partir daqui.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="411"/>
+        <location filename="../qml/AurDetailsPage.qml" line="428"/>
         <source>This script runs as administrator when the package is installed, updated or removed.</source>
         <translation>Este script é executado com privilégios de administrador quando o pacote é instalado, atualizado ou removido.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="412"/>
+        <location filename="../qml/AurDetailsPage.qml" line="429"/>
         <source>This file is installed with the package and can start programs.</source>
         <translation>Este ficheiro é instalado com o pacote e pode iniciar aplicações.</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="422"/>
+        <location filename="../qml/AurDetailsPage.qml" line="446"/>
+        <source>I have read the changes and trust them</source>
+        <translation>Li as alterações e confio nelas</translation>
+    </message>
+    <message>
+        <location filename="../qml/AurDetailsPage.qml" line="447"/>
         <source>I have read the PKGBUILD and the files above, and trust them</source>
         <translation>Li o PKGBUILD e os ficheiros acima e confio neles</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="423"/>
+        <location filename="../qml/AurDetailsPage.qml" line="448"/>
         <source>I have read the PKGBUILD and trust it</source>
         <translation>Li o PKGBUILD e confio nele</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="466"/>
+        <location filename="../qml/AurDetailsPage.qml" line="491"/>
         <source>Next package</source>
         <translation>Pacote seguinte</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="467"/>
+        <location filename="../qml/AurDetailsPage.qml" line="492"/>
         <source>Build and update %n package(s)</source>
         <translation>
             <numerusform>Compilar e atualizar %n pacote</numerusform>
@@ -755,7 +775,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="468"/>
+        <location filename="../qml/AurDetailsPage.qml" line="493"/>
         <source>Build and install %n package(s)</source>
         <translation>
             <numerusform>Compilar e instalar %n pacote</numerusform>
@@ -763,32 +783,32 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="469"/>
+        <location filename="../qml/AurDetailsPage.qml" line="494"/>
         <source>Build and update</source>
         <translation>Compilar e atualizar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Rebuild and reinstall</source>
         <translation>Voltar a compilar e reinstalar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="470"/>
+        <location filename="../qml/AurDetailsPage.qml" line="495"/>
         <source>Build and install</source>
         <translation>Compilar e instalar</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="479"/>
+        <location filename="../qml/AurDetailsPage.qml" line="504"/>
         <source>Skip this package</source>
         <translation>Ignorar este pacote</translation>
     </message>
     <message>
-        <location filename="../qml/AurDetailsPage.qml" line="480"/>
+        <location filename="../qml/AurDetailsPage.qml" line="505"/>
         <source>Skip</source>
         <translation>Ignorar</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="481"/>
+        <location filename="../qml/AurDetailsPage.qml" line="506"/>
         <source>Skip and update %n package(s)</source>
         <translation>
             <numerusform>Ignorar e atualizar %n pacote</numerusform>
@@ -796,7 +816,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/AurDetailsPage.qml" line="482"/>
+        <location filename="../qml/AurDetailsPage.qml" line="507"/>
         <source>Skip and install %n package(s)</source>
         <translation>
             <numerusform>Ignorar e instalar %n pacote</numerusform>
@@ -1954,317 +1974,317 @@ A operação falhou (código de saída %1).
 <context>
     <name>pkgscan</name>
     <message>
-        <location filename="../src/pkgscan.cpp" line="66"/>
+        <location filename="../src/pkgscan.cpp" line="67"/>
         <source>Downloads a script and runs it directly</source>
         <translation>Transfere um script e executa-o diretamente</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="67"/>
+        <location filename="../src/pkgscan.cpp" line="68"/>
         <source>The downloaded code is executed without being stored or verified, so it can change at any time.</source>
         <translation>O código transferido é executado sem ser guardado ou verificado, pelo que pode mudar a qualquer momento.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="70"/>
+        <location filename="../src/pkgscan.cpp" line="71"/>
         <source>Downloads something outside the source list</source>
         <translation>Transfere conteúdo que não consta da lista de fontes</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="71"/>
+        <location filename="../src/pkgscan.cpp" line="72"/>
         <source>Only files listed in source=() are checked against a checksum. This download is not.</source>
         <translation>Apenas os ficheiros indicados em source=() são verificados através de uma soma de verificação. Esta transferência não é.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="74"/>
+        <location filename="../src/pkgscan.cpp" line="75"/>
         <source>Decodes hidden text and runs it</source>
         <translation>Descodifica texto oculto e executa-o</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="75"/>
+        <location filename="../src/pkgscan.cpp" line="76"/>
         <source>Encoding a command before running it has no purpose other than hiding what it does.</source>
         <translation>Codificar um comando antes de o executar não tem outra finalidade senão ocultar o que faz.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="78"/>
+        <location filename="../src/pkgscan.cpp" line="79"/>
         <source>Decodes encoded data</source>
         <translation>Descodifica dados codificados</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="79"/>
+        <location filename="../src/pkgscan.cpp" line="80"/>
         <source>Check what the decoded data is and what happens with it.</source>
         <translation>Verifica o conteúdo dos dados descodificados e o que é feito com eles.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="82"/>
+        <location filename="../src/pkgscan.cpp" line="83"/>
         <source>Opens a network connection from the shell</source>
         <translation>Abre uma ligação de rede a partir da shell</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="83"/>
+        <location filename="../src/pkgscan.cpp" line="84"/>
         <source>This is how remote-control backdoors are started. A build or install script has no reason to do this.</source>
         <translation>É assim que são ativadas portas traseiras de acesso remoto. Um script de compilação ou instalação não tem qualquer motivo para o fazer.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="87"/>
+        <location filename="../src/pkgscan.cpp" line="88"/>
         <source>Accesses keys, passwords or browser data</source>
         <translation>Acede a chaves, palavras-passe ou dados do navegador</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="88"/>
+        <location filename="../src/pkgscan.cpp" line="89"/>
         <source>These files hold your logins. Building or installing a package never needs them.</source>
         <translation>Estes ficheiros contêm os teus dados de acesso. A compilação ou instalação de um pacote nunca precisa de lhes aceder.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="91"/>
+        <location filename="../src/pkgscan.cpp" line="92"/>
         <source>Changes who may become administrator</source>
         <translation>Altera quem pode obter privilégios de administrador</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="92"/>
+        <location filename="../src/pkgscan.cpp" line="93"/>
         <source>Editing sudo, polkit, PAM or the library preload list can give lasting, silent root access.</source>
         <translation>Alterar as definições do sudo, polkit, PAM ou a lista de pré-carregamento de bibliotecas pode conceder acesso root permanente e sem aviso.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="95"/>
+        <location filename="../src/pkgscan.cpp" line="96"/>
         <source>Deletes a whole directory tree</source>
         <translation>Elimina uma árvore de diretórios inteira</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="96"/>
+        <location filename="../src/pkgscan.cpp" line="97"/>
         <source>This removes the root or home directory.</source>
         <translation>Isto elimina o diretório raiz ou o diretório pessoal.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="99"/>
+        <location filename="../src/pkgscan.cpp" line="100"/>
         <source>Contains text hidden as escape codes</source>
         <translation>Contém texto oculto sob a forma de códigos de escape</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="100"/>
+        <location filename="../src/pkgscan.cpp" line="101"/>
         <source>Readable scripts do not need to spell out text byte by byte.</source>
         <translation>Os scripts legíveis não precisam de representar o texto byte a byte.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="103"/>
+        <location filename="../src/pkgscan.cpp" line="104"/>
         <source>Runs text that is put together at run time</source>
         <translation>Executa texto construído durante a execução</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="104"/>
+        <location filename="../src/pkgscan.cpp" line="105"/>
         <source>With eval the command that really runs is not visible in the script. Check where its input comes from.</source>
         <translation>Com eval, o comando efetivamente executado não é visível no script. Verifica a origem dos dados utilizados.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="107"/>
+        <location filename="../src/pkgscan.cpp" line="108"/>
         <source>Asks for administrator rights while building</source>
         <translation>Solicita privilégios de administrador durante a compilação</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="108"/>
+        <location filename="../src/pkgscan.cpp" line="109"/>
         <source>A build runs as your user and must not need root.</source>
         <translation>A compilação é executada com as permissões do utilizador atual e não deve precisar de privilégios de root.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="111"/>
+        <location filename="../src/pkgscan.cpp" line="112"/>
         <source>Touches a home directory</source>
         <translation>Acede ao diretório pessoal</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="112"/>
+        <location filename="../src/pkgscan.cpp" line="113"/>
         <source>Packages install into system directories. Check what is read from or written to the home directory.</source>
         <translation>Os pacotes são instalados em diretórios do sistema. Verifica o que é lido ou escrito no diretório pessoal.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="115"/>
+        <location filename="../src/pkgscan.cpp" line="116"/>
         <source>Sets something up to run automatically</source>
         <translation>Configura a execução automática de algo</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="116"/>
+        <location filename="../src/pkgscan.cpp" line="117"/>
         <source>Cron jobs, autostart entries and shell start-up files keep running after the installation.</source>
         <translation>As tarefas do cron, as entradas de arranque automático e os ficheiros de inicialização da shell continuam ativos após a instalação.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="119"/>
+        <location filename="../src/pkgscan.cpp" line="120"/>
         <source>Enables or starts a service</source>
         <translation>Ativa ou inicia um serviço</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="120"/>
+        <location filename="../src/pkgscan.cpp" line="121"/>
         <source>Packages should leave it to you to enable their services.</source>
         <translation>Os pacotes devem deixar ao utilizador a decisão de ativar os respetivos serviços.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="123"/>
+        <location filename="../src/pkgscan.cpp" line="124"/>
         <source>Gives a program elevated rights</source>
         <translation>Concede privilégios acrescidos a uma aplicação</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="124"/>
+        <location filename="../src/pkgscan.cpp" line="125"/>
         <source>A setuid bit or capability lets the program act with more rights than the user who starts it.</source>
         <translation>Um bit setuid ou uma capacidade permite que a aplicação atue com mais privilégios do que o utilizador que a inicia.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="127"/>
-        <source>Turns off the check of the server's identity</source>
+        <location filename="../src/pkgscan.cpp" line="128"/>
+        <source>Turns off the check of the server&apos;s identity</source>
         <translation>Desativa a verificação da identidade do servidor</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="128"/>
+        <location filename="../src/pkgscan.cpp" line="129"/>
         <source>Without certificate checks anybody on the network can replace the download.</source>
         <translation>Sem a verificação dos certificados, qualquer pessoa na rede pode substituir o ficheiro transferido.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="131"/>
+        <location filename="../src/pkgscan.cpp" line="132"/>
         <source>Changes the system while building</source>
         <translation>Altera o sistema durante a compilação</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="132"/>
+        <location filename="../src/pkgscan.cpp" line="133"/>
         <source>A build only creates files inside its own directory.</source>
         <translation>Uma compilação cria ficheiros apenas no próprio diretório.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="135"/>
+        <location filename="../src/pkgscan.cpp" line="136"/>
         <source>Runs an inline script in another language</source>
         <translation>Executa um script incorporado noutra linguagem</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="136"/>
+        <location filename="../src/pkgscan.cpp" line="137"/>
         <source>Read the embedded code as carefully as the rest.</source>
         <translation>Lê o código incorporado com o mesmo cuidado que o restante código.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="233"/>
+        <location filename="../src/pkgscan.cpp" line="234"/>
         <source>Contains a long block of encoded data</source>
         <translation>Contém um longo bloco de dados codificados</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="234"/>
+        <location filename="../src/pkgscan.cpp" line="235"/>
         <source>Encoded blocks can hide a program or script. Check what it is decoded into.</source>
         <translation>Os blocos codificados podem ocultar uma aplicação ou um script. Verifica o conteúdo obtido após a descodificação.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="442"/>
+        <location filename="../src/pkgscan.cpp" line="443"/>
         <source>The PKGBUILD downloads something .SRCINFO does not list</source>
         <translation>O PKGBUILD transfere conteúdo que não consta do .SRCINFO</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="443"/>
+        <location filename="../src/pkgscan.cpp" line="444"/>
         <source>The AUR shows the sources from .SRCINFO, but makepkg downloads what the PKGBUILD says.</source>
         <translation>O AUR apresenta as fontes indicadas em .SRCINFO, mas o makepkg transfere aquilo que o PKGBUILD especifica.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="594"/>
+        <location filename="../src/pkgscan.cpp" line="595"/>
         <source>Download address is put together from variables</source>
         <translation>O endereço de transferência é construído a partir de variáveis</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="594"/>
+        <location filename="../src/pkgscan.cpp" line="595"/>
         <source>Work out where this source really comes from.</source>
         <translation>Determina a verdadeira origem desta fonte.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="600"/>
+        <location filename="../src/pkgscan.cpp" line="601"/>
         <source>Downloads from a bare IP address</source>
         <translation>Transfere ficheiros a partir de um endereço IP sem nome de domínio</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="601"/>
+        <location filename="../src/pkgscan.cpp" line="602"/>
         <source>Real projects publish their files under a name. %1 cannot be traced to anybody.</source>
         <translation>Os projetos legítimos disponibilizam os ficheiros sob um nome de domínio. Não é possível identificar a quem pertence %1.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="603"/>
+        <location filename="../src/pkgscan.cpp" line="604"/>
         <source>Downloads from a file-sharing, paste or link-shortening service</source>
         <translation>Transfere ficheiros a partir de um serviço de partilha de ficheiros, publicação de texto ou encurtamento de ligações</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="604"/>
+        <location filename="../src/pkgscan.cpp" line="605"/>
         <source>Anybody can upload to %1 anonymously and replace the file later.</source>
         <translation>Qualquer pessoa pode carregar ficheiros anonimamente para %1 e substituí-los mais tarde.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="610"/>
+        <location filename="../src/pkgscan.cpp" line="611"/>
         <source>Builds whatever is in the repository at that moment</source>
         <translation>Compila o conteúdo existente no repositório nesse momento</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="611"/>
+        <location filename="../src/pkgscan.cpp" line="612"/>
         <source>The source is not pinned to a commit or tag, so the code can differ from what the maintainer tested.</source>
         <translation>A origem não está associada a um commit ou tag específico, pelo que o código pode diferir daquele que foi testado pelo responsável pela manutenção.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="625"/>
+        <location filename="../src/pkgscan.cpp" line="626"/>
         <source>Download is not verified</source>
         <translation>A transferência não é verificada</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="626"/>
+        <location filename="../src/pkgscan.cpp" line="627"/>
         <source>This file has no checksum and is fetched without encryption, so anybody on the network can replace it.</source>
         <translation>Este ficheiro não tem uma soma de verificação e é transferido sem encriptação, pelo que qualquer pessoa na rede o pode substituir.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="627"/>
+        <location filename="../src/pkgscan.cpp" line="628"/>
         <source>This file has no checksum (SKIP), so whatever the server sends is accepted.</source>
         <translation>Este ficheiro não tem uma soma de verificação (SKIP), pelo que é aceite qualquer conteúdo enviado pelo servidor.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="629"/>
+        <location filename="../src/pkgscan.cpp" line="630"/>
         <source>Download is only verified with an outdated checksum</source>
         <translation>A transferência é verificada apenas através de uma soma de verificação desatualizada</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="630"/>
+        <location filename="../src/pkgscan.cpp" line="631"/>
         <source>MD5 and SHA-1 can be forged. Current packages use SHA-256 or BLAKE2.</source>
         <translation>As somas MD5 e SHA-1 podem ser falsificadas. Os pacotes atuais utilizam SHA-256 ou BLAKE2.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="800"/>
+        <location filename="../src/pkgscan.cpp" line="801"/>
         <source>Runs a command as soon as the PKGBUILD is read</source>
         <translation>Executa um comando assim que o PKGBUILD é lido</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="801"/>
+        <location filename="../src/pkgscan.cpp" line="802"/>
         <source>Code outside of the build functions already runs when package information is generated, before anything is built.</source>
         <translation>O código que está fora das funções de compilação é executado quando são geradas as informações do pacote, antes de começar qualquer compilação.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="812"/>
+        <location filename="../src/pkgscan.cpp" line="813"/>
         <source>Writes outside the package directory</source>
         <translation>Escreve fora do diretório do pacote</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="813"/>
+        <location filename="../src/pkgscan.cpp" line="814"/>
         <source>A build may only create files below $pkgdir and $srcdir. This line changes the running system directly.</source>
         <translation>Uma compilação só pode criar ficheiros em $pkgdir e $srcdir. Esta linha altera diretamente o sistema em execução.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="842"/>
+        <location filename="../src/pkgscan.cpp" line="843"/>
         <source>Nobody maintains this package</source>
         <translation>Este pacote não tem responsável pela manutenção</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="843"/>
+        <location filename="../src/pkgscan.cpp" line="844"/>
         <source>Orphaned packages can be adopted by anyone, and nobody is watching for problems.</source>
         <translation>Qualquer pessoa pode assumir a manutenção de pacotes órfãos, sem que exista alguém a acompanhar eventuais problemas.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="845"/>
+        <location filename="../src/pkgscan.cpp" line="846"/>
         <source>The maintainer has changed</source>
         <translation>O responsável pela manutenção foi alterado</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="846"/>
+        <location filename="../src/pkgscan.cpp" line="847"/>
         <source>Submitted by %1, now maintained by %2. Taking over an abandoned package is a known way to slip in malware.</source>
         <translation>Submetido por %1 e atualmente mantido por %2. Assumir a manutenção de um pacote abandonado é uma forma conhecida de introduzir malware.</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="849"/>
+        <location filename="../src/pkgscan.cpp" line="850"/>
         <source>This package is very new</source>
         <translation>Este pacote é recente</translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/pkgscan.cpp" line="850"/>
+        <location filename="../src/pkgscan.cpp" line="851"/>
         <source>It was first submitted %n day(s) ago, so few people have looked at it.</source>
         <translation>
             <numerusform>Foi submetido pela primeira vez há %n dia, pelo que poucas pessoas tiveram oportunidade de o analisar.</numerusform>
@@ -2272,7 +2292,7 @@ A operação falhou (código de saída %1).
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/pkgscan.cpp" line="854"/>
+        <location filename="../src/pkgscan.cpp" line="855"/>
         <source>The last change is %n hour(s) old. Malicious updates are usually found and removed within days.</source>
         <translation>
             <numerusform>A última alteração ocorreu há %n hora. As atualizações maliciosas são normalmente detetadas e removidas no espaço de alguns dias.</numerusform>
@@ -2280,7 +2300,7 @@ A operação falhou (código de saída %1).
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../src/pkgscan.cpp" line="859"/>
+        <location filename="../src/pkgscan.cpp" line="860"/>
         <source>It has %n vote(s). Problems in rarely used packages stay unnoticed for longer.</source>
         <translation>
             <numerusform>Tem %n voto. Os problemas em pacotes pouco utilizados podem passar despercebidos durante mais tempo.</numerusform>
@@ -2288,12 +2308,12 @@ A operação falhou (código de saída %1).
         </translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="853"/>
+        <location filename="../src/pkgscan.cpp" line="854"/>
         <source>This package changed very recently</source>
         <translation>Este pacote foi alterado muito recentemente</translation>
     </message>
     <message>
-        <location filename="../src/pkgscan.cpp" line="858"/>
+        <location filename="../src/pkgscan.cpp" line="859"/>
         <source>Hardly anybody uses this package</source>
         <translation>Este pacote é pouco utilizado</translation>
     </message>
